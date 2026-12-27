@@ -1,16 +1,17 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
-  { name: "Home", href: "#home" },
-  { name: "About", href: "#about" },
-  { name: "Skills", href: "#skills" },
-  { name: "Projects", href: "#projects" },
-  { name: "Contact", href: "#contact" },
+  { name: "Home", href: "/#home" },
+  { name: "About", href: "/#about" },
+  { name: "Skills", href: "/#skills" },
+  { name: "Projects", href: "/#projects" },
+  { name: "Contact", href: "/#contact" },
 ];
 
 export default function Navbar() {
@@ -42,19 +43,27 @@ export default function Navbar() {
       <nav
         className={cn(
           "fixed top-0 left-0 w-full z-[100] transition-all duration-300",
-          scrolled ? "glass py-4 shadow-lg" : "bg-transparent py-6",
+          scrolled ? "bg-white/85 dark:bg-black/85 backdrop-blur-xl border-b border-black/5 dark:border-white/10 py-4 shadow-lg" : "bg-transparent py-6",
           isOpen && "bg-transparent shadow-none" // Clear background when menu is open
         )}
       >
         <div className="container mx-auto px-6 max-w-7xl flex justify-between items-center relative z-[110]">
           <motion.a
-            href="#home"
+            href="/#home"
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
-            className="text-2xl font-bold tracking-tighter"
+            className="flex items-center gap-2.5 group"
+            aria-label="Sabbella Laharika Home"
             onClick={() => setIsOpen(false)}
           >
-            SL<span className="text-primary">.</span>
+            <Image
+              src="/brand-logo.webp"
+              alt="Sabbella Laharika logo"
+              width={38}
+              height={38}
+              priority
+              className="rounded-full shadow-sm group-hover:scale-105 transition-transform"
+            />
           </motion.a>
 
           {/* Desktop Nav */}

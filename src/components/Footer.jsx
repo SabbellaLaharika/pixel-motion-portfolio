@@ -1,7 +1,8 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
-import { FaGithub, FaLinkedin, FaWhatsapp } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaWhatsapp, FaYoutube } from "react-icons/fa";
 import { Phone, Mail } from "lucide-react";
 
 export default function Footer() {
@@ -17,6 +18,12 @@ export default function Footer() {
       icon: <FaLinkedin size={18} />,
       href: process.env.NEXT_PUBLIC_PERSONAL_LINKEDIN,
       color: "hover:text-blue-600"
+    },
+    {
+      name: "YouTube",
+      icon: <FaYoutube size={18} />,
+      href: "https://www.youtube.com/@LaharikaSabbella",
+      color: "hover:text-red-500"
     },
     {
       name: "WhatsApp",
@@ -48,11 +55,17 @@ export default function Footer() {
     >
       <div className="container mx-auto px-6 max-w-7xl flex flex-col md:flex-row justify-between items-center gap-8">
         <div className="flex flex-col items-center md:items-start gap-2">
-          <p className="text-gray-900 dark:text-white font-bold text-lg tracking-tighter">
-            SL<span className="text-primary">.</span>
-          </p>
+          <Image
+            src="/brand-logo.webp"
+            alt="Sabbella Laharika logo"
+            width={34}
+            height={34}
+            loading="lazy"
+            className="rounded-full shadow-sm"
+          />
           <p className="text-gray-500 dark:text-gray-400 text-[11px]">
-            © {new Date().getFullYear()} Sabbella Laharika. Built for scalability.
+            © {new Date().getFullYear()} Sabbella Laharika. Built for AI,
+            backend &amp; full-stack scale.
           </p>
         </div>
         
@@ -71,7 +84,7 @@ export default function Footer() {
               </a>
             ))}
           </div>
-          <p className="text-gray-400 dark:text-gray-600 text-[9px] uppercase tracking-[0.2em] font-bold">
+          <p className="text-gray-600 dark:text-gray-400 text-[9px] uppercase tracking-[0.2em] font-bold">
             Next.js • Tailwind • Framer Motion
           </p>
         </div>

@@ -1,24 +1,24 @@
 # Pixel-Motion Portfolio | Sabbella Laharika
 
-A premium, high-performance personal portfolio built with Next.js, tailored for a **Software Engineer** specializing in Backend Systems, Distributed Architectures, and Scalable Solutions.
+A modern, high-performance personal portfolio built with Next.js for **Sabbella Laharika**, an **AI, Backend & Full-Stack Engineer** specializing in Multi-Agent AI Systems, RAG Pipelines, Event-Driven Architectures, and Scalable Full-Stack Platforms.
 
 ## 🚀 Live Demo
 View the live project here: [https://sabbella-laharika-portfolio.vercel.app/](https://sabbella-laharika-portfolio.vercel.app/)
 
 ## ✨ Key Features
-- **Modern UI/UX**: Clean, minimal design with a focus on professional "glassmorphism" aesthetics.
-- **Horizontal Project Navigation**: A custom-built, touch-optimized horizontal carousel with detailed project expansion panels.
-- **Dynamic Content**: In-depth architecture challenges and outcome metrics for all featured projects.
-- **Responsive & Theme-Aware**: Fully responsive layout with seamless Light/Dark mode transitions.
-- **Contact Integration**: Integrated with EmailJS for direct messaging and optimized contact cards for Call/WhatsApp.
+- **8 Featured Case Studies**: Interactive carousel with zoomable `.webp` architecture diagrams, Problem → Challenge → Outcome breakdowns, and live/GitHub links.
+- **46-Repository Archive (`/projects`)**: Dedicated searchable archive with real-time keyword & tech-stack search, category filters, `Has Demo` filter, and a **Video Previews / Compact Cards** toggle (with embedded live preview for **MedEcho**).
+- **Interactive Bento Skills Matrix**: Filterable technology stack (`All Stack`, `AI & Agents`, `Backend & Systems`, `Data & DevOps`) with brand icons and smooth Framer Motion transitions.
+- **Performance & Accessibility**: Compressed `.webp` assets, Next.js `<Image>` with lazy loading, `@media (prefers-reduced-motion: reduce)` support, and Light/Dark + multi-accent theme switching.
+- **Contact Integration**: EmailJS contact form alongside clickable links for Email, GitHub, LinkedIn, YouTube, Phone, and WhatsApp.
 
 ## 🛠️ Technology Stack
-- **Framework**: Next.js 15 (App Router)
-- **Styling**: Tailwind CSS
+- **Framework**: Next.js 16 (App Router) & React 19
+- **Styling**: Tailwind CSS v4
 - **Animations**: Framer Motion
 - **Icons**: Lucide React & React Icons
-- **Deployment**: Vercel
 - **Contact Service**: EmailJS
+- **Deployment**: Vercel
 
 ## 💻 Getting Started
 
@@ -26,7 +26,7 @@ Follow these steps to run the project locally on your machine.
 
 ### Prerequisites
 - Node.js (v18.0.0 or higher)
-- npm or yarn
+- npm
 
 ### Installation
 1. **Clone the repository:**
@@ -57,23 +57,14 @@ Follow these steps to run the project locally on your machine.
    ```
 
 5. **Open the project:**
-   Navigate to [http://localhost:3000](http://localhost:3000) in your browser.
+   Navigate to [http://localhost:3000](http://localhost:3000) (and [http://localhost:3000/projects](http://localhost:3000/projects) for the full 46-project archive).
 
 ## 🚀 Deployment on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new).
-
-1. **Push your code to GitHub.**
-2. **Import the project into Vercel:**
-   - Log in to your Vercel account.
-   - Click **"New Project"**.
-   - Select your `pixel-motion-portfolio` repository.
-3. **Configure Environment Variables:**
-   - During the import process, expand the **Environment Variables** section.
-   - Add all the keys from your `.env.local` (e.g., `NEXT_PUBLIC_PERSONAL_EMAIL`, `NEXT_PUBLIC_EMAILJS_PUBLIC_KEY`, etc.).
-4. **Deploy:**
-   - Click **"Deploy"**. Vercel will automatically build and host your portfolio.
-   - Any future pushes to your GitHub `main` branch will trigger an automatic redeployment.
+1. Push your code to GitHub (`main` branch).
+2. Import `pixel-motion-portfolio` into [Vercel](https://vercel.com/new).
+3. Add the environment variables from `.env.local` in Vercel's **Environment Variables** settings.
+4. Click **Deploy**.
 
 ## 📄 License
 This project is for personal portfolio purposes. Feel free to use the structure as inspiration for your own work!

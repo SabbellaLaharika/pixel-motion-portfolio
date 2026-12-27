@@ -1,7 +1,7 @@
 "use client";
 
 import { useTheme } from "next-themes";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { Moon, Sun, Palette, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/lib/utils";
@@ -14,18 +14,26 @@ const colors = [
   { name: "Orange", value: "orange", bg: "bg-orange-500" },
 ];
 
+const emptySubscribe = () => () => {};
+
 export default function ThemeSwitcher() {
-  const { theme, setTheme, resolvedTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
+  const { setTheme, resolvedTheme } = useTheme();
+  const mounted = useSyncExternalStore(
+    emptySubscribe,
+    () => true,
+    () => false
+  );
   const [isOpen, setIsOpen] = useState(false);
-  const [activeColor, setActiveColor] = useState("blue");
+  const [activeColor, setActiveColor] = useState(() => {
+    if (typeof window !== "undefined") {
+      return localStorage.getItem("theme-color") || "blue";
+    }
+    return "blue";
+  });
 
   useEffect(() => {
-    setMounted(true);
-    const savedColor = localStorage.getItem("theme-color") || "blue";
-    setActiveColor(savedColor);
-    document.documentElement.setAttribute("data-color", savedColor);
-  }, []);
+    document.documentElement.setAttribute("data-color", activeColor);
+  }, [activeColor]);
 
   const handleColorChange = (color) => {
     setActiveColor(color);
@@ -56,7 +64,11 @@ export default function ThemeSwitcher() {
             >
               <div className="flex justify-between items-center mb-4 pb-2 border-b border-gray-500/20">
                 <span className="text-sm font-semibold">Theme</span>
-                <button onClick={() => setIsOpen(false)} className="text-gray-400 hover:text-white">
+                <button
+                  onClick={() => setIsOpen(false)}
+                  aria-label="Close theme menu"
+                  className="text-gray-400 hover:text-white"
+                >
                   <X size={16} />
                 </button>
               </div>
@@ -97,6 +109,7 @@ export default function ThemeSwitcher() {
                         activeColor === c.value ? "ring-2 ring-offset-2 ring-offset-background ring-primary scale-110" : ""
                       )}
                       title={c.name}
+                      aria-label={`Select ${c.name} accent color`}
                     />
                   ))}
                 </div>

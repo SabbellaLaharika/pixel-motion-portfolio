@@ -44,18 +44,19 @@ export default function Hero() {
               Available for Opportunities
             </motion.div>
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 leading-tight">
-              I'm <span className="text-gradient">Sabbella Laharika</span>
+              I&apos;m <span className="text-gradient">Sabbella Laharika</span>
             </h1>
             <p className="text-lg md:text-xl text-gray-600 dark:text-gray-400 mb-8 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-              Backend & Systems Engineer specializing in robust, scalable architectures. 
-              Passionate about Distributed Systems, Event-Driven Design, and High-Performance Engineering.
+              AI, Backend &amp; Full-Stack Engineer building production-grade
+              multi-agent systems, RAG pipelines, and event-driven distributed
+              architectures.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
               <a 
                 href="#projects" 
                 className="w-full sm:w-auto px-8 py-4 bg-primary text-white rounded-xl font-bold flex items-center justify-center gap-2 shadow-xl shadow-primary/20 hover:shadow-2xl hover:shadow-primary/30 hover:-translate-y-1 transition-all group animate-shimmer"
               >
-                View Architecture Cases <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
+                Explore My Work <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
               </a>
               <MagneticButton
                 href="#contact"
@@ -75,7 +76,7 @@ export default function Hero() {
           >
             <div className="aspect-[4/5] relative z-10 rounded-3xl overflow-hidden border-8 border-white/50 dark:border-white/10 shadow-2xl group">
               <Image 
-                src="/Photo1.jpg"
+                src="/Photo1.webp"
                 alt="Sabbella Laharika"
                 fill
                 sizes="(max-width: 768px) 60vw, (max-width: 1024px) 40vw, 25vw"

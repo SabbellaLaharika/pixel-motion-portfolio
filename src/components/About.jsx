@@ -30,12 +30,12 @@ export default function About() {
             >
               <div className="w-full h-full rounded-full overflow-hidden border-4 border-white dark:border-white/10 shadow-2xl relative z-10 transition-transform duration-500 group-hover:scale-105">
                 <Image
-                  src="/Photo2.jpg"
+                  src="/about-avatar.webp"
                   alt="Sabbella Laharika"
                   fill
-                  sizes="(max-width: 768px) 192px, 224px"
-                  className="object-cover"
-                  priority
+                  sizes="(max-width: 768px) 224px, 256px"
+                  className="object-cover object-top"
+                  loading="lazy"
                 />
               </div>
               <div className="absolute -inset-2 bg-gradient-to-tr from-primary to-accent blur-2xl opacity-30 dark:opacity-45 rounded-full -z-10 animate-pulse" />
@@ -50,15 +50,18 @@ export default function About() {
               className="flex-1 text-center lg:text-left"
             >
               <p className="text-lg text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
-                I'm a dedicated Software Developer based in India, with a deep passion for engineering 
-                scalable, efficient software solutions. My journey in technology is driven by a constant 
-                desire to solve complex problems and learn the latest industry standards.
+                I&apos;m a Software Engineer based in India focused on building
+                resilient backend architectures, AI-powered workflows, and
+                full-stack web platforms. Across 46+ engineering repositories, I&apos;ve
+                shipped everything from CQRS financial ledgers and RabbitMQ
+                pipelines to multi-agent LangGraph and RAG systems.
               </p>
               <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed mb-8">
-                Whether it's developing robust backend architectures, optimizing algorithms, or creating 
-                user-facing applications, I thrive on the challenge of building reliable systems from the ground up. 
-                Currently, I'm focusing on mastering distributed systems, modern software design patterns, 
-                and scalable cloud architectures.
+                Whether designing tenant-isolated SaaS APIs, fine-tuning local
+                LLMs, or containerizing microservices with Docker, I prioritize
+                reliability, observability, and clean system boundaries.
+                Currently, I&apos;m deepening my work in agentic AI harnesses,
+                distributed consensus, and production ML evaluation.
               </p>
               <div className="flex justify-center lg:justify-start">
                 <a 
@@ -81,9 +84,9 @@ export default function About() {
               transition={{ delay: 0.2 }}
               className="group glass p-8 rounded-3xl text-center border border-black/[0.05] dark:border-white/5 hover:-translate-y-1 hover:border-primary/30 shadow-sm hover:shadow-2xl hover:shadow-primary/5 transition-all duration-300"
             >
-              <h4 className="text-4xl font-black text-primary mb-2 group-hover:scale-110 transition-transform duration-300">2+</h4>
-              <p className="text-[10px] uppercase tracking-[0.2em] font-black text-gray-500 dark:text-gray-500 mb-1">Industry Standard</p>
-              <p className="text-gray-900 dark:text-gray-300 font-bold">Years Experience</p>
+              <h4 className="text-4xl font-black text-primary mb-2 group-hover:scale-110 transition-transform duration-300">35+</h4>
+              <p className="text-[10px] uppercase tracking-[0.2em] font-black text-gray-600 dark:text-gray-400 mb-1">End-to-End Demos</p>
+              <p className="text-gray-900 dark:text-gray-300 font-bold">Video Walkthroughs</p>
             </motion.div>
             
             <motion.div 
@@ -93,8 +96,8 @@ export default function About() {
               transition={{ delay: 0.3 }}
               className="group glass p-8 rounded-3xl text-center border border-black/[0.05] dark:border-white/5 hover:-translate-y-1 hover:border-primary/30 shadow-sm hover:shadow-2xl hover:shadow-primary/5 transition-all duration-300"
             >
-              <h4 className="text-4xl font-black text-primary mb-2 group-hover:scale-110 transition-transform duration-300">18+</h4>
-              <p className="text-[10px] uppercase tracking-[0.2em] font-black text-gray-500 dark:text-gray-500 mb-1">Production Level</p>
+              <h4 className="text-4xl font-black text-primary mb-2 group-hover:scale-110 transition-transform duration-300">46+</h4>
+              <p className="text-[10px] uppercase tracking-[0.2em] font-black text-gray-600 dark:text-gray-400 mb-1">Production Level</p>
               <p className="text-gray-900 dark:text-gray-300 font-bold">Systems Built</p>
             </motion.div>
 
@@ -106,7 +109,7 @@ export default function About() {
               className="group glass p-8 rounded-3xl text-center border border-black/[0.05] dark:border-white/5 hover:-translate-y-1 hover:border-primary/30 shadow-sm hover:shadow-2xl hover:shadow-primary/5 transition-all duration-300"
             >
               <h4 className="text-4xl font-black text-primary mb-2 group-hover:scale-110 transition-transform duration-300">CSE</h4>
-              <p className="text-[10px] uppercase tracking-[0.2em] font-black text-gray-500 dark:text-gray-500 mb-1">Academic Foundation</p>
+              <p className="text-[10px] uppercase tracking-[0.2em] font-black text-gray-600 dark:text-gray-400 mb-1">Academic Foundation</p>
               <p className="text-gray-900 dark:text-gray-300 font-bold">B.Tech Degree</p>
             </motion.div>
           </div>

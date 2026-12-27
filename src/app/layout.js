@@ -15,13 +15,28 @@ const outfit = Outfit({
 });
 
 export const metadata = {
-  title: "Sabbella Laharika | Software Engineer",
-  description: "Personal portfolio of Sabbella Laharika, a Software Developer specializing in Distributed Systems, Event-Driven Architecture, and Scalable Backend Solutions.",
-  keywords: ["Sabbella Laharika", "Software Developer", "Backend Engineer", "Distributed Systems", "Event Sourcing", "CQRS", "Node.js", "Java", "Next.js"],
+  title: "Sabbella Laharika | AI, Backend & Full-Stack Engineer",
+  description:
+    "Personal portfolio of Sabbella Laharika, a Software Engineer specializing in AI/LLM Agents, Distributed Backend Systems, RAG Pipelines, and Full-Stack Architecture.",
+  keywords: [
+    "Sabbella Laharika",
+    "Software Engineer",
+    "AI Engineer",
+    "Backend Engineer",
+    "Distributed Systems",
+    "LangGraph",
+    "RAG",
+    "Event Sourcing",
+    "CQRS",
+    "Node.js",
+    "Python",
+    "FastAPI",
+    "Next.js",
+  ],
   authors: [{ name: "Sabbella Laharika" }],
   icons: {
-    icon: "/favicon-circle.png",
-    apple: "/favicon-circle.png",
+    icon: "/favicon-brand.png",
+    apple: "/favicon-brand.png",
   },
 };
 

@@ -1,0 +1,1670 @@
+{
+  "projects": [
+    {
+      "id": "bank-account-management-system",
+      "title": "Bank Account Management System (Event Sourcing & CQRS)",
+      "description": "Bank Account Management System implements an event-sourced, CQRS backend for auditable ledger operations. Built with Node.js and TypeScript, it stores immutable events in PostgreSQL, uses snapshots and asynchronous projections for performant queries, supports time-travel balance lookups, and runs in Docker.",
+      "category": "Backend",
+      "domains": [
+        "Backend Development"
+      ],
+      "roles": [
+        "Backend Developer",
+        "Software Architect"
+      ],
+      "difficulty": "Hard",
+      "objective": "Build a bank account management system using Event Sourcing and CQRS. The project focuses on backend architecture for financial operations and demonstrates how event-driven data storage and query separation can support auditable account management.",
+      "industry": [
+        "Finance"
+      ],
+      "techStack": [
+        "Node.js",
+        "TypeScript",
+        "Express",
+        "PostgreSQL",
+        "Docker",
+        "Docker Compose",
+        "OpenAPI",
+        "Swagger UI",
+        "yamljs",
+        "pg",
+        "ts-node",
+        "dotenv",
+        "cors"
+      ],
+      "github": "https://github.com/SabbellaLaharika/Bank-Account-Management-System",
+      "youtube": "https://youtu.be/8GdX55md3V4",
+      "docker": [
+        "sabbellalaharika/bank-account-management-system",
+        "postgres:15-alpine"
+      ],
+      "featured": true
+    },
+    {
+      "id": "git-mastery-challenge-devops-simulator",
+      "title": "Git Mastery Challenge: Resolve Pre-Built Conflicts in DevOps Simulator",
+      "description": "Git Mastery Challenge demonstrates Git and GitHub version control workflows by resolving pre-built merge conflicts across multiple branches in a DevOps Simulator repository. The project covers branching, merging, rebasing, cherry-picking, reverting, resetting, stashing, and reflog-based recovery, highlighting practical conflict resolution and version control workflows.",
+      "category": "DevOps",
+      "domains": [
+        "Backend Development",
+        "DevOps"
+      ],
+      "roles": [
+        "Backend Developer",
+        "DevOps Engineer",
+        "Full Stack Developer",
+        "Software Engineer"
+      ],
+      "difficulty": "Intermediate",
+      "objective": "Resolve pre-built merge conflicts across multiple branches in the DevOps Simulator repository, practice Git and GitHub workflows, and document the conflict resolution process.",
+      "industry": [
+        "Technology"
+      ],
+      "techStack": [
+        "Git",
+        "GitHub"
+      ],
+      "github": "https://github.com/SabbellaLaharika/git-solved-22A91A05J9",
+      "youtube": "https://youtu.be/708Sv1cRq_Y",
+      "docker": [],
+      "featured": false
+    },
+    {
+      "id": "multi-tenant-saas-platform-with-project-task-management",
+      "title": "Multi-Tenant SaaS Platform with Project & Task Management",
+      "description": "A full-stack multi-tenant SaaS platform for managing projects and tasks across multiple organizations. Built with React, Node.js, Express.js, and PostgreSQL, it provides tenant-specific user management, project workflows, task tracking, and role-based access control through separate administrative and user dashboards. The platform uses JWT authentication, password hashing, and Docker-based containerization to support secure and organized application workflows.",
+      "category": "Full Stack",
+      "domains": [
+        "Backend Development",
+        "Frontend Development"
+      ],
+      "roles": [
+        "Backend Developer",
+        "Full Stack Developer",
+        "Software Engineer"
+      ],
+      "difficulty": "Hard",
+      "objective": "Build a production-ready multi-tenant SaaS application that allows multiple organizations to manage their teams, projects, and tasks independently, with tenant data isolation, role-based access control, authentication, database management, and Docker containerization.",
+      "industry": [
+        "Enterprise Software",
+        "Project Management"
+      ],
+      "techStack": [
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "JWT",
+        "bcryptjs",
+        "Axios",
+        "Docker",
+        "Docker Compose"
+      ],
+      "github": "https://github.com/SabbellaLaharika/GPP-Task3-Multi-Tenant-SaaS-Platform-with-Project-Task-Management",
+      "youtube": "https://youtu.be/RoXgAkotIO4",
+      "docker": [
+        "postgres:15",
+        "sabbellalaharika/gpp-task3-frontend",
+        "sabbellalaharika/gpp-task3-backend"
+      ],
+      "featured": true
+    },
+    {
+      "id": "event-driven-user-activity-tracking-service",
+      "title": "Event-Driven User Activity Tracking Service with RabbitMQ and Rate Limiting",
+      "description": "Built an event-driven user activity tracking service using Node.js, Express, RabbitMQ, and MongoDB. The system decouples REST API ingestion from background persistence through asynchronous message processing, with IP-based rate limiting, payload validation, explicit message acknowledgments, controlled consumer processing, error handling, automated tests, and Docker-based deployment.",
+      "category": "Distributed Systems",
+      "domains": [
+        "Backend Development"
+      ],
+      "roles": [
+        "Backend Developer",
+        "Software Engineer"
+      ],
+      "difficulty": "Hard",
+      "objective": "Build a microservice-based user activity tracking system that ingests events through a REST API, publishes them to RabbitMQ, processes them asynchronously with a consumer worker, applies IP-based rate limiting, and persists activity records in MongoDB.",
+      "industry": [
+        "E-commerce",
+        "Fintech",
+        "SaaS",
+        "Technology"
+      ],
+      "techStack": [
+        "Node.js",
+        "Express",
+        "JavaScript",
+        "RabbitMQ",
+        "amqplib",
+        "MongoDB",
+        "Mongoose",
+        "Docker",
+        "Docker Compose",
+        "Swagger UI",
+        "Jest",
+        "dotenv"
+      ],
+      "github": "https://github.com/SabbellaLaharika/Event-Driven-User-Activity-Tracking-Service-with-RabbitMQ-and-Rate-Limiting",
+      "youtube": "https://youtu.be/Yyj938rxjso",
+      "docker": [
+        "rabbitmq:3-management-alpine",
+        "mongo:latest",
+        "sabbellalaharika/rabbitmq-rate-limiting-api",
+        "sabbellalaharika/rabbitmq-rate-limiting-consumer"
+      ],
+      "featured": true
+    },
+    {
+      "id": "nextjs-sftp-file-manager",
+      "title": "Next.js SFTP File Manager",
+      "description": "A browser-based SFTP file manager built with Next.js that provides secure access to remote directories through a web interface. It supports file listing, navigation, upload progress, downloads, previews, renaming, and deletion, using server-side SSH2 connectivity and streaming-based file transfers.",
+      "category": "Full Stack",
+      "domains": [
+        "DevOps",
+        "Backend Development",
+        "Frontend Development"
+      ],
+      "roles": [
+        "Backend Developer",
+        "Frontend Developer",
+        "Full Stack Developer"
+      ],
+      "difficulty": "Hard",
+      "objective": "Build a secure browser-based SFTP file manager with server-side credential handling, file streaming, and a responsive web interface for remote file operations.",
+      "industry": [
+        "Software Development"
+      ],
+      "techStack": [
+        "Next.js 14",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Node.js",
+        "Node.js Streams",
+        "SSH2",
+        "Busboy",
+        "Docker",
+        "Docker Compose",
+        "Nginx",
+        "Playwright",
+        "Lucide React"
+      ],
+      "github": "https://github.com/SabbellaLaharika/nextjs-sftp-file-manager",
+      "youtube": "https://youtu.be/P6SvGFok0qY",
+      "docker": [
+        "atmoz/sftp",
+        "sabbellalaharika/nextjs-sftp-client"
+      ],
+      "featured": false
+    },
+    {
+      "id": "conflict-free-versioned-docs",
+      "title": "Collaborative Document Store",
+      "description": "A MongoDB-backed collaborative document store that addresses lost updates in concurrent editing using optimistic concurrency control, atomic version checks, and patch-based revision history. It provides a REST API and browser dashboard for document editing, conflict resolution, full-text search, tag filtering, analytics, and schema migration.",
+      "category": "Backend",
+      "domains": [
+        "Backend Development"
+      ],
+      "roles": [
+        "Backend Developer",
+        "Full Stack Developer",
+        "Software Engineer"
+      ],
+      "difficulty": "Hard",
+      "objective": "Build a collaborative document backend with MongoDB, optimistic concurrency control, version history, full-text search, analytics, and schema migration support.",
+      "industry": [
+        "Software Development"
+      ],
+      "techStack": [
+        "Node.js",
+        "TypeScript",
+        "Express.js",
+        "MongoDB 7",
+        "Docker",
+        "Docker Compose",
+        "Jest",
+        "Supertest",
+        "diff",
+        "jsdiff"
+      ],
+      "github": "https://github.com/SabbellaLaharika/ConflictFree-Versioned-Docs",
+      "youtube": "https://youtu.be/FxfwO-WQ1RI",
+      "docker": [
+        "mongo:7",
+        "sabbellalaharika/wiki-backend"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ftp-stream-monitor",
+      "title": "FTP Stream Monitor",
+      "description": "FTP Stream Monitor is a full-stack system for tracking remote FTP file changes and streaming updates to a browser dashboard. It uses recursive polling, in-memory snapshot diffing, and WebSocket updates to detect additions, modifications, and deletions across remote directories, with an interactive file explorer and preview interface.",
+      "category": "Full Stack",
+      "domains": [
+        "Backend Development",
+        "Frontend Development"
+      ],
+      "roles": [
+        "Backend Developer",
+        "Frontend Developer",
+        "Full Stack Developer"
+      ],
+      "difficulty": "Hard",
+      "objective": "Build a web dashboard that monitors a remote FTP server, detects file system changes through periodic polling, and broadcasts updates to connected clients using WebSockets.",
+      "industry": [
+        "Software Development"
+      ],
+      "techStack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Socket.IO",
+        "basic-ftp",
+        "vsftpd",
+        "Docker",
+        "Docker Compose",
+        "Jest",
+        "ts-jest",
+        "Tailwind CSS"
+      ],
+      "github": "https://github.com/SabbellaLaharika/FtpStreamMonitor",
+      "youtube": "https://youtu.be/DGp8L3YB6Uk",
+      "docker": [
+        "fauria/vsftpd",
+        "sabbellalaharika/ftp-stream-monitor"
+      ],
+      "featured": false
+    },
+    {
+      "id": "realtime-sync-benchmark-engine",
+      "title": "Real-Time Collaboration Sync Engine: WebSockets vs HTTP Long Polling",
+      "description": "A real-time collaboration engine that synchronizes multi-user cursor events and benchmarks WebSockets against HTTP Long Polling. Uses Redis Pub/Sub for distributed room synchronization and k6 to compare protocol latency under load.",
+      "category": "Distributed Systems",
+      "domains": [
+        "Backend Development",
+        "DevOps"
+      ],
+      "roles": [
+        "Backend Developer",
+        "DevOps Engineer",
+        "Site Reliability Engineer"
+      ],
+      "difficulty": "Hard",
+      "objective": "Build and benchmark a real-time collaboration engine using WebSockets and HTTP Long Polling, with distributed synchronization, connection management, and load testing.",
+      "industry": [
+        "Technology"
+      ],
+      "techStack": [
+        "Node.js",
+        "Express",
+        "JavaScript",
+        "WebSockets",
+        "HTTP Long Polling",
+        "Redis",
+        "ioredis",
+        "Docker",
+        "Docker Compose",
+        "k6"
+      ],
+      "github": "https://github.com/SabbellaLaharika/Realtime-sync-benchmark-engine",
+      "youtube": "https://youtu.be/KAI5O-VcRtA",
+      "docker": [
+        "sabbellalaharika/realtime-sync-benchmark-engine",
+        "redis:alpine"
+      ],
+      "featured": false
+    },
+    {
+      "id": "react-news-aggregator-performance-showcase",
+      "title": "React News Aggregator (Performance Optimization Showcase)",
+      "description": "A React-powered HackerNews client optimized for data-heavy feeds. It uses concurrent API fetching, list virtualization, code splitting, memoization, and responsive image handling to improve responsiveness, reduce layout shifts, and minimize unnecessary rendering.",
+      "category": "Other",
+      "domains": [
+        "Frontend Development",
+        "Web Performance"
+      ],
+      "roles": [
+        "Frontend Developer",
+        "Software Engineer"
+      ],
+      "difficulty": "Intermediate",
+      "objective": "Build and optimize a high-performance news aggregator by profiling a baseline React application and applying frontend performance improvements.",
+      "industry": [
+        "E-commerce",
+        "SaaS"
+      ],
+      "techStack": [
+        "React 19",
+        "Vite",
+        "JavaScript",
+        "HackerNews API",
+        "@tanstack/react-virtual",
+        "Lodash",
+        "Rollup",
+        "Chrome DevTools",
+        "Lighthouse",
+        "Docker",
+        "Docker Compose",
+        "Nginx"
+      ],
+      "github": "https://github.com/SabbellaLaharika/react-news-performance",
+      "youtube": "https://youtu.be/X8BV9wYrA50",
+      "docker": [
+        "sabbellalaharika/react-news-performance"
+      ],
+      "featured": false
+    },
+    {
+      "id": "spring-config-hub",
+      "title": "Centralized Configuration Service with Spring Cloud Config",
+      "description": "A centralized configuration system for Spring Boot microservices using Spring Cloud Config and a Git-backed repository. It supports environment-specific configuration, health checks, and dynamic refresh without restarting the client service. The architecture includes a Config Server, inventory client service, and Docker Compose orchestration.",
+      "category": "Distributed Systems",
+      "domains": [
+        "Backend Development",
+        "Cloud Computing",
+        "DevOps"
+      ],
+      "roles": [
+        "Backend Developer",
+        "DevOps Engineer",
+        "Software Developer"
+      ],
+      "difficulty": "Hard",
+      "objective": "Build a Git-backed centralized configuration service and a client microservice that consumes and refreshes configuration dynamically.",
+      "industry": [
+        "E-commerce"
+      ],
+      "techStack": [
+        "Java 21",
+        "Spring Boot",
+        "Spring Cloud Config",
+        "Spring Boot Actuator",
+        "Maven",
+        "Git",
+        "YAML",
+        "Docker",
+        "Docker Compose"
+      ],
+      "github": "https://github.com/SabbellaLaharika/spring-config-hub",
+      "youtube": "https://youtu.be/Y8ZW6Wagosk",
+      "docker": [
+        "sabbellalaharika/spring-config-hub-config-server",
+        "sabbellalaharika/spring-config-hub-inventory-service"
+      ],
+      "featured": false
+    },
+    {
+      "id": "meshmeet",
+      "title": "MeshMeet",
+      "description": "MeshMeet is a multi-peer WebRTC video conferencing application built with Next.js and TypeScript for small-group browser-based meetings. It uses a custom Socket.IO signaling server, mesh topology for direct peer connections, and real-time chat to support low-latency collaboration.",
+      "category": "Full Stack",
+      "domains": [
+        "Frontend Development",
+        "Backend Development",
+        "Real-Time Communication"
+      ],
+      "roles": [
+        "Backend Developer",
+        "Frontend Developer",
+        "Full Stack Developer"
+      ],
+      "difficulty": "Hard",
+      "objective": "Build a multi-peer video chat application using WebRTC, TypeScript, and Next.js with a custom signaling server, peer connection lifecycle management, and in-call controls.",
+      "industry": [
+        "Telecommunications"
+      ],
+      "techStack": [
+        "Next.js 14",
+        "React 18",
+        "TypeScript",
+        "Tailwind CSS",
+        "Socket.IO",
+        "WebRTC",
+        "Node.js",
+        "Docker",
+        "Docker Compose"
+      ],
+      "github": "https://github.com/SabbellaLaharika/MeshMeet",
+      "youtube": "https://youtu.be/H4L81-wvtCA",
+      "docker": [
+        "sabbellalaharika/meshmeet-app"
+      ],
+      "featured": false
+    },
+    {
+      "id": "notify-core",
+      "title": "NotifyCore",
+      "description": "NotifyCore is a TypeScript notification service API that centralizes email and SMS delivery workflows for backend systems. Built with Express, MongoDB, and Mongoose, it validates incoming payloads, stores notification records, exposes paginated retrieval, and provides health and API documentation endpoints for reliable service integration and testing.",
+      "category": "Backend",
+      "domains": [],
+      "roles": [],
+      "difficulty": "Hard",
+      "objective": "Build a production-grade backend API for a Notification Service using Node.js and TypeScript. This task challenges you to adopt modern development practices including strong type enforcement, comprehensive automated testing, and containerization. You will learn to design robust API endpoints, implement layered architecture with strict type safety, and write extensive unit and integration tests using Jest. Furthermore, you will gain hands-on experience with multi-stage Docker builds and Docker Compose orchestration for application deployment and environment consistency. This project serves as a foundational microservice, demonstrating your ability to build reliable, maintainable, and testable backend systems.",
+      "industry": [],
+      "techStack": [
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Mongoose",
+        "Docker",
+        "Docker Compose",
+        "Jest",
+        "Supertest",
+        "Swagger UI"
+      ],
+      "github": "https://github.com/SabbellaLaharika/NotifyCore",
+      "youtube": "https://youtu.be/e0o1d8mAb34",
+      "docker": [
+        "sabbellalaharika/notification-service",
+        "mongo:6.0"
+      ],
+      "featured": false
+    },
+    {
+      "id": "resilient-service-proxy",
+      "title": "Resilient External Service Proxy API",
+      "description": "A fault-tolerant API gateway built with Python and FastAPI that protects downstream services from traffic spikes, transient failures, and outages. Implements sliding-window rate limiting, a circuit breaker state machine, and exponential backoff retry logic in a containerized microservice architecture.",
+      "category": "Distributed Systems",
+      "domains": [],
+      "roles": [],
+      "difficulty": "Intermediate",
+      "objective": "Develop a robust API proxy that intelligently handles calls to an external third-party service by implementing Circuit Breaker, Retry, and Rate Limiting patterns. You will build a fault-tolerant backend system, learn to prevent cascading failures in distributed environments, manage request traffic, and implement strategies for automatically recovering from temporary service outages. Mastering these patterns is essential for building highly available, production-ready microservices.",
+      "industry": [],
+      "techStack": [
+        "Python",
+        "FastAPI",
+        "Uvicorn",
+        "AsyncIO",
+        "HTTPX",
+        "Docker",
+        "Docker Compose",
+        "Pytest",
+        "pytest-asyncio"
+      ],
+      "github": "https://github.com/SabbellaLaharika/Resilient-Service-Proxy",
+      "youtube": "https://youtu.be/YzYnEZuUYR8",
+      "docker": [
+        "sabbellalaharika/resilient-service-proxy",
+        "sabbellalaharika/external-mock-service"
+      ],
+      "featured": false
+    },
+    {
+      "id": "multi-tenant-saas-crm-api",
+      "title": "Multi-Tenant SaaS CRM REST API with Role-Based Access Control",
+      "description": "A multi-tenant SaaS CRM backend for secure customer relationship management across organizations. It uses JWT authentication, tenant-scoped data access, RBAC, and PostgreSQL-backed services to isolate records, enforce permissions, and support contacts, deals, tasks, and dashboard analytics through a production-oriented Express API.",
+      "category": "Backend",
+      "domains": [],
+      "roles": [],
+      "difficulty": "Intermediate",
+      "objective": "Build a secure, multi-tenant Customer Relationship Management (CRM) REST API suitable for a SaaS product. You will learn to implement robust data isolation between different organizations using a shared database architecture, enforce tenant-aware data access policies, and build comprehensive role-based access control (RBAC). Mastering multi-tenancy and data isolation is essential for developing secure, scalable B2B applications where preventing cross-tenant data leakage is critical.",
+      "industry": [],
+      "techStack": [
+        "Node.js",
+        "Express.js",
+        "JavaScript",
+        "PostgreSQL",
+        "JWT",
+        "bcryptjs",
+        "Docker",
+        "Docker Compose",
+        "Swagger",
+        "OpenAPI",
+        "Jest",
+        "Supertest"
+      ],
+      "github": "https://github.com/SabbellaLaharika/SaaS-CRM-API",
+      "youtube": "https://youtu.be/y6aA_58iUeQ",
+      "docker": [
+        "sabbellalaharika/saas-crm-api",
+        "postgres:15-alpine"
+      ],
+      "featured": false
+    },
+    {
+      "id": "asynchronous-user-profile-service",
+      "title": "Asynchronous User Profile Service",
+      "description": "An event-driven backend microservice built with Node.js, Express.js, MySQL, and RabbitMQ. It separates synchronous user profile operations from asynchronous updates using a producer-consumer architecture, durable message queues, and a dedicated background worker. Includes the Repository Pattern, Joi validation, bcrypt password hashing, UUID-based identifiers, resilient message processing, Docker Compose orchestration, and automated testing.",
+      "category": "Backend Development",
+      "domains": [],
+      "roles": [],
+      "difficulty": "Intermediate",
+      "objective": "Build a robust backend user profile service using Express.js, MySQL, and RabbitMQ that handles core user data and delegates complex profile updates to an asynchronous message queue. You will learn to design RESTful APIs, implement the Repository Pattern for clean data access, set up Docker Compose for multi-container orchestration, and utilize RabbitMQ for event-driven, decoupled background processing. Mastering asynchronous processing is crucial for building scalable, responsive microservices that prevent heavy background tasks from blocking user interactions in high-traffic environments.",
+      "industry": [],
+      "techStack": [
+        "Node.js",
+        "JavaScript",
+        "Express.js",
+        "RabbitMQ",
+        "AMQP",
+        "amqplib",
+        "MySQL 8",
+        "mysql2",
+        "Joi",
+        "bcrypt",
+        "Swagger UI",
+        "Jest",
+        "Supertest",
+        "Docker",
+        "Docker Compose",
+        "dotenv"
+      ],
+      "github": "https://github.com/SabbellaLaharika/Async-User-Profile-Service",
+      "youtube": "https://youtu.be/-tvHpn64s54",
+      "docker": [
+        "sabbellalaharika/async-user-profile-api",
+        "sabbellalaharika/async-user-profile-consumer",
+        "mysql:8",
+        "rabbitmq:3-management-alpine"
+      ],
+      "featured": false
+    },
+    {
+      "id": "llm-prompt-router-for-intent-classification",
+      "title": "LLM-Powered Prompt Router for Intent Classification",
+      "description": "LLM-Powered Prompt Router implements an intent-based routing service using Python and Flask. It classifies user messages with an LLM and routes them to specialized prompts for code, data, writing, and career tasks. It supports OpenAI and Groq providers, manual intent overrides, confidence-threshold classification, a web UI, CLI, batch testing, and JSONL logging.",
+      "category": "AI & LLM",
+      "domains": [
+        "Backend Development",
+        "Machine Learning"
+      ],
+      "roles": [
+        "Backend Developer",
+        "Machine Learning Engineer",
+        "Software Developer"
+      ],
+      "difficulty": "Intermediate",
+      "objective": "Build an LLM-powered prompt routing service that classifies user intent and directs requests to specialized AI personas. The project focuses on prompt engineering, intent classification, structured LLM outputs, provider integration, confidence-based routing, and observability.",
+      "industry": [],
+      "techStack": [
+        "Python",
+        "Flask",
+        "OpenAI",
+        "Groq",
+        "Flask-CORS",
+        "python-dotenv",
+        "Docker",
+        "Docker Compose"
+      ],
+      "github": "https://github.com/SabbellaLaharika/LLM-Powered-Prompt-Router-for-Intent-Classification",
+      "youtube": "https://youtu.be/OPDXAa8K4P0",
+      "docker": [
+        "sabbellalaharika/llm-prompt-router"
+      ],
+      "featured": false
+    },
+    {
+      "id": "privacy-first-ecommerce-chatbot-with-ollama-llama-3-2",
+      "title": "Offline Customer Support Chatbot (Ollama & Llama 3.2)",
+      "description": "Offline Customer Support Chatbot implements a locally running e-commerce support assistant using Python, Ollama, and Llama 3.2 3B. It evaluates zero-shot and one-shot prompting across customer support queries, comparing response relevance, coherence, and helpfulness while keeping inference local.",
+      "category": "AI & LLM",
+      "domains": [
+        "Backend Development",
+        "Machine Learning"
+      ],
+      "roles": [
+        "Backend Developer",
+        "Machine Learning Engineer",
+        "Software Developer"
+      ],
+      "difficulty": "Easy",
+      "objective": "Build a local e-commerce customer support chatbot using Ollama and Llama 3.2 3B. The project focuses on prompt engineering, local LLM inference, and evaluating zero-shot and one-shot prompting approaches for customer support responses.",
+      "industry": [
+        "E-commerce",
+        "Technology"
+      ],
+      "techStack": [
+        "Python",
+        "Ollama",
+        "Llama 3.2 3B",
+        "Requests"
+      ],
+      "github": "https://github.com/SabbellaLaharika/Privacy-First-E-commerce-Chatbot-with-Ollama-Llama-3.2",
+      "youtube": "https://youtu.be/QQ1BMODEAVw",
+      "docker": [],
+      "featured": false
+    },
+    {
+      "id": "double-inverted-pendulum-rl",
+      "title": "Double Inverted Pendulum - Reinforcement Learning",
+      "description": "Built a custom 2D physics-based reinforcement learning environment for a double inverted pendulum using Pymunk and Pygame. Trained a Proximal Policy Optimization (PPO) agent with Stable-Baselines3 and PyTorch to balance two linked poles using six-dimensional state observations, continuous force control, and reward shaping. Includes simulation-based evaluation, visualization, and Dockerized application, training, and evaluation workflows.",
+      "category": "Machine Learning",
+      "domains": [
+        "Data Science",
+        "Machine Learning"
+      ],
+      "roles": [
+        "Machine Learning Engineer",
+        "Software Engineer"
+      ],
+      "difficulty": "Hard",
+      "objective": "Design a custom physics simulation for a double inverted pendulum, define observation and action spaces, engineer a reward function, and train and evaluate a PPO reinforcement learning agent to learn balancing behavior.",
+      "industry": [
+        "Game Development",
+        "Robotics"
+      ],
+      "techStack": [
+        "Python",
+        "Gymnasium",
+        "Pymunk",
+        "Pygame",
+        "Stable-Baselines3",
+        "PyTorch",
+        "NumPy",
+        "Pandas",
+        "Matplotlib",
+        "ImageIO",
+        "Docker",
+        "Docker Compose",
+        "pytest"
+      ],
+      "github": "https://github.com/SabbellaLaharika/Reinforcement-Learning-double-inverted-pendulum",
+      "youtube": "https://youtu.be/cZUS2jCjInA",
+      "docker": [
+        "sabbellalaharika/rl-dip-app",
+        "sabbellalaharika/rl-dip-train",
+        "sabbellalaharika/rl-dip-evaluate"
+      ],
+      "featured": false
+    },
+    {
+      "id": "real-time-speech-to-intent-pipeline",
+      "title": "Production-Ready Real-Time Speech-to-Intent Pipeline",
+      "description": "Built a fully local, real-time voice assistant pipeline that processes audio through automatic speech recognition, heuristic-based intent classification, and text-to-speech generation. Developed with FastAPI, faster-whisper, Piper TTS, and ONNX Runtime, the system emphasizes privacy-conscious offline processing, CPU-based inference, latency monitoring, benchmarking, and Docker-based deployment.",
+      "category": "Machine Learning",
+      "domains": [
+        "Backend Development",
+        "Machine Learning"
+      ],
+      "roles": [
+        "AI Engineer",
+        "Backend Developer",
+        "Machine Learning Engineer"
+      ],
+      "difficulty": "Hard",
+      "objective": "Build and profile a fully local, end-to-end voice assistant pipeline integrating speech recognition, intent classification, and speech generation within a strict sub-2-second latency budget.",
+      "industry": [
+        "Healthcare"
+      ],
+      "techStack": [
+        "Python",
+        "FastAPI",
+        "faster-whisper",
+        "ONNX Runtime",
+        "Piper TTS",
+        "Docker",
+        "Docker Compose",
+        "Uvicorn",
+        "NumPy",
+        "python-multipart",
+        "python-dotenv"
+      ],
+      "github": "https://github.com/SabbellaLaharika/Real-Time-Speech-to-Intent-Pipeline",
+      "youtube": "https://youtu.be/H4jSVWNEaZ4",
+      "docker": [
+        "sabbellalaharika/real-time-speech-to-intent-pipeline"
+      ],
+      "featured": false
+    },
+    {
+      "id": "defi-sports-oracle",
+      "title": "DeFi Sports Betting Oracle",
+      "description": "A full-stack decentralized sports betting dApp that combines Solidity smart contracts, an off-chain Node.js Oracle service, and a React frontend to support player-performance updates, match finalization, and automated on-chain bet settlement.",
+      "category": "Blockchain Development",
+      "domains": [
+        "Backend Development",
+        "Blockchain"
+      ],
+      "roles": [
+        "Backend Developer",
+        "Blockchain Developer",
+        "Full Stack Developer"
+      ],
+      "difficulty": "Hard",
+      "objective": "Build a decentralized sports betting platform that connects off-chain sports data with on-chain betting markets through an Oracle service, enabling player-performance updates, match finalization, and smart-contract-based wager settlement.",
+      "industry": [
+        "Finance",
+        "Gaming"
+      ],
+      "techStack": [
+        "Solidity",
+        "Hardhat",
+        "Ethereum",
+        "Ethers.js",
+        "Node.js",
+        "Express.js",
+        "React",
+        "Vite",
+        "JavaScript",
+        "CSS",
+        "MetaMask",
+        "Docker",
+        "Docker Compose",
+        "TheSportsDB API"
+      ],
+      "github": "https://github.com/SabbellaLaharika/DeFi-Sports-Oracle",
+      "youtube": "https://youtu.be/1gjEEUYAC44",
+      "docker": [
+        "sabbellalaharika/defi-sports-oracle-hardhat",
+        "sabbellalaharika/defi-sports-oracle-oracle",
+        "sabbellalaharika/defi-sports-oracle-frontend"
+      ],
+      "featured": false
+    },
+    {
+      "id": "global-climate-debate-ai-simulator",
+      "title": "Global Climate Debate AI Simulator",
+      "description": "A multi-agent climate policy debate simulator that models discussions between the USA, EU, and China using local policy retrieval and LLM-powered generation. The system combines FastAPI orchestration, ChromaDB document retrieval, and Ollama inference to generate stance-aware responses grounded in country-specific climate policy datasets.",
+      "category": "AI & LLM",
+      "domains": [
+        "Backend Development",
+        "Machine Learning"
+      ],
+      "roles": [
+        "Backend Developer",
+        "AI Engineer"
+      ],
+      "difficulty": "Intermediate",
+      "objective": "Build a multi-agent AI application that simulates climate policy debates using local policy documents, retrieval-augmented generation, conversational state management, and a REST API.",
+      "industry": [
+        "Technology"
+      ],
+      "techStack": [
+        "Python",
+        "FastAPI",
+        "Ollama",
+        "Llama 3",
+        "ChromaDB",
+        "SentenceTransformers",
+        "Hugging Face Hub",
+        "Pydantic",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Docker",
+        "Docker Compose",
+        "Pytest"
+      ],
+      "github": "https://github.com/SabbellaLaharika/ClimateDebateAI",
+      "youtube": "https://youtu.be/FPgSP6NlwKo",
+      "docker": [
+        "ollama/ollama",
+        "sabbellalaharika/climatedebateai-api"
+      ],
+      "featured": false
+    },
+    {
+      "id": "visiondetect-containerized-yolov8-object-detection-api-web-ui",
+      "title": "VisionDetect: Containerized YOLOv8 Object Detection API & Web UI",
+      "description": "VisionDetect is a containerized object detection application that lets users upload images, configure confidence thresholds, and view annotated results through a FastAPI backend and Streamlit interface. It combines YOLOv8 inference, persistent model and output volumes, and a multi-service Docker architecture to provide a practical computer vision workflow.",
+      "category": "Computer Vision",
+      "domains": [
+        "Machine Learning",
+        "Computer Vision",
+        "Backend Development"
+      ],
+      "roles": [
+        "Backend Developer",
+        "Data Scientist",
+        "Machine Learning Engineer"
+      ],
+      "difficulty": "Intermediate",
+      "objective": "Build a containerized web application and REST API that performs image object detection using YOLOv8 and displays annotated results through a web interface.",
+      "industry": [
+        "Technology"
+      ],
+      "techStack": [
+        "Python",
+        "FastAPI",
+        "Streamlit",
+        "Ultralytics YOLOv8",
+        "PyTorch",
+        "Pillow",
+        "Docker",
+        "Docker Compose",
+        "uv"
+      ],
+      "github": "https://github.com/SabbellaLaharika/VisionDetect-API",
+      "youtube": "https://youtu.be/Bsj4coUiayk",
+      "docker": [
+        "sabbellalaharika/visiondetect-api",
+        "sabbellalaharika/visiondetect-ui"
+      ],
+      "featured": false
+    },
+    {
+      "id": "structured-output-llm",
+      "title": "Structured Output LLM Fine-Tuning: Llama 3.2 3B",
+      "description": "Fine-tunes Llama 3.2 3B Instruct with LoRA and LlamaFactory to extract schema-compliant JSON from invoices and purchase orders. Includes curated training data, evaluation against prompt-engineering baselines, and exploration of constrained decoding.",
+      "category": "AI & LLM",
+      "domains": [],
+      "roles": [],
+      "difficulty": "Hard",
+      "objective": "You will fine-tune a Llama 3.2 model to reliably extract structured JSON data from unstructured business documents like invoices and purchase orders. You will learn parameter-efficient fine-tuning (LoRA) using the LlamaFactory web UI, master the critical skill of data curation for structured output, and conduct a rigorous before-and-after evaluation to measure the impact on parse success rate. This task mirrors a core challenge in enterprise AI: ensuring LLM outputs are consistently machine-parseable for integration into production data pipelines.",
+      "industry": [],
+      "techStack": [
+        "Python",
+        "Llama 3.2 3B Instruct",
+        "LlamaFactory",
+        "LoRA",
+        "PyTorch",
+        "Hugging Face Transformers",
+        "JSON Schema"
+      ],
+      "github": "https://github.com/SabbellaLaharika/structured-output-llm",
+      "youtube": "https://youtu.be/OXJipu4jQUg",
+      "docker": [],
+      "featured": false
+    },
+    {
+      "id": "local-ai-email-auto-responder",
+      "title": "Local AI Email Auto-Responder",
+      "description": "LocalMail AI is a privacy-first email automation system that monitors IMAP inboxes and generates context-aware replies using a local LLM through n8n and Ollama. Built with Docker Compose, it preserves email threads, prevents automated reply loops, and keeps email processing on-device.",
+      "category": "AI & LLM",
+      "domains": [
+        "Backend Development",
+        "Machine Learning"
+      ],
+      "roles": [
+        "Automation Engineer",
+        "Backend Developer",
+        "Machine Learning Engineer"
+      ],
+      "difficulty": "Intermediate",
+      "objective": "Build a fully local, privacy-preserving AI email auto-responder using n8n for workflow automation and Ollama for on-device LLM inference.",
+      "industry": [
+        "Technology"
+      ],
+      "techStack": [
+        "Python",
+        "n8n",
+        "Ollama",
+        "Llama 3 8B",
+        "Docker Compose",
+        "IMAP",
+        "SMTP",
+        "NVIDIA CUDA"
+      ],
+      "github": "https://github.com/SabbellaLaharika/localmail-ai",
+      "youtube": "https://youtu.be/eiyyV7cikR0",
+      "docker": [
+        "n8nio/n8n",
+        "ollama/ollama"
+      ],
+      "featured": false
+    },
+    {
+      "id": "neo4j-cinegraph",
+      "title": "Movie Knowledge Graph with Neo4j & Docker",
+      "description": "A containerized movie knowledge graph using Neo4j to model connected relationships between movies, actors, directors, producers, and genres. Supports Cypher-based graph traversal, actor filmography searches, co-actor analysis, and degree-based graph analytics.",
+      "category": "Backend",
+      "domains": [
+        "Backend Development",
+        "Data Engineering"
+      ],
+      "roles": [
+        "Backend Developer",
+        "Data Engineer",
+        "Software Developer"
+      ],
+      "difficulty": "Intermediate",
+      "objective": "Build a containerized movie knowledge graph, model connected data, and use Cypher queries to explore relationships and perform graph analytics.",
+      "industry": [
+        "Technology"
+      ],
+      "techStack": [
+        "Neo4j 5.18.0",
+        "Cypher",
+        "Docker Compose",
+        "Docker",
+        "Neo4j Browser"
+      ],
+      "github": "https://github.com/SabbellaLaharika/neo4j-cinegraph",
+      "youtube": "https://youtu.be/1A7mO2Fvii4",
+      "docker": [
+        "neo4j:5.18.0"
+      ],
+      "featured": false
+    },
+    {
+      "id": "obsidian-ollama-rag",
+      "title": "AI-Powered Personal Knowledge Base with Obsidian & Ollama",
+      "description": "A privacy-focused personal knowledge system that uses Obsidian, local Ollama models, and retrieval-augmented generation to answer natural-language questions over Markdown notes. It combines semantic retrieval, local embeddings, and structured note metadata to provide context-grounded answers without sending private knowledge to external cloud services.",
+      "category": "AI & LLM",
+      "domains": [
+        "Data Science",
+        "Machine Learning"
+      ],
+      "roles": [
+        "Data Scientist",
+        "Machine Learning Engineer",
+        "Software Developer"
+      ],
+      "difficulty": "Intermediate",
+      "objective": "Build a local RAG knowledge base that organizes Markdown notes, retrieves relevant context semantically, and generates grounded answers using locally hosted LLMs.",
+      "industry": [
+        "Technology"
+      ],
+      "techStack": [
+        "Obsidian",
+        "Lumina",
+        "Smart Connections",
+        "Dataview",
+        "Ollama",
+        "Llama 3.2 1B",
+        "Nomic Embed Text",
+        "Docker Compose",
+        "Markdown",
+        "YAML"
+      ],
+      "github": "https://github.com/SabbellaLaharika/obsidian-ollama-rag",
+      "youtube": "https://youtu.be/oXLTuQlrtmI",
+      "docker": [],
+      "featured": false
+    },
+    {
+      "id": "conversational-form-builder",
+      "title": "AI-Powered Conversational Form Builder with JSON Schema",
+      "description": "Generates and refines dynamic web forms from natural-language prompts using AI and JSON Schema Draft-07. A React and TypeScript frontend connects to a Node.js and Express API that integrates language model providers and validates generated schemas with Ajv before rendering. Users can answer clarifying questions, refine forms through multi-turn conversations, compare versions, and export JSON Schemas, React components, and cURL commands.",
+      "category": "AI & LLM",
+      "domains": [],
+      "roles": [],
+      "difficulty": "Hard",
+      "objective": "You will build a full-stack application featuring a conversational AI that generates complex web forms based on natural language. You will learn to enforce structured outputs (JSON Schema) from a Large Language Model (LLM), manage multi-turn conversational state, and render dynamic UIs in real-time with React. This project develops critical skills for creating reliable, production-ready AI applications that go beyond simple text generation.",
+      "industry": [],
+      "techStack": [
+        "React 19",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Express.js",
+        "Vite",
+        "CSS",
+        "JSON Schema Draft-07",
+        "Ajv",
+        "Google Gemini",
+        "Groq",
+        "OpenAI",
+        "Docker",
+        "Docker Compose"
+      ],
+      "github": "https://github.com/SabbellaLaharika/Conversational-Form-Builder",
+      "youtube": "https://youtu.be/B1gXgAHx85k",
+      "docker": [
+        "sabbellalaharika/conversational-form-builder-backend",
+        "sabbellalaharika/conversational-form-builder-frontend"
+      ],
+      "featured": false
+    },
+    {
+      "id": "document-qa-rag-pipeline",
+      "title": "Full-Stack Document Q&A AI with RAG Pipeline and Source Attribution",
+      "description": "A full-stack Retrieval-Augmented Generation application that enables users to upload PDF, TXT, or Markdown documents and ask natural-language questions grounded in source text. The system implements configurable fixed-size or sentence-based chunking, 1536-dimensional embeddings, HNSW similarity search through PostgreSQL pgvector, and clickable citation attribution. FastAPI orchestrates ingestion and retrieval while React provides interactive document visualization, query controls, and pipeline latency tracing.",
+      "category": "AI & LLM",
+      "domains": [],
+      "roles": [],
+      "difficulty": "Intermediate",
+      "objective": "Build a full-stack Retrieval-Augmented Generation (RAG) application that answers questions about uploaded documents. You will learn to implement and fine-tune each stage of a RAG pipeline—from chunking and embedding to retrieval and source-cited generation. This project addresses the critical challenge of trust in AI by making the model's reasoning process transparent and verifiable through precise source attribution.",
+      "industry": [],
+      "techStack": [
+        "Python",
+        "FastAPI",
+        "Pydantic",
+        "Uvicorn",
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Lucide React",
+        "PostgreSQL",
+        "pgvector",
+        "HNSW",
+        "OpenAI",
+        "Groq",
+        "PyMuPDF",
+        "tiktoken",
+        "NumPy",
+        "psycopg",
+        "Docker",
+        "Docker Compose",
+        "Nginx"
+      ],
+      "github": "https://github.com/SabbellaLaharika/DocumentQA-RAG-Pipeline",
+      "youtube": "https://youtu.be/Nlpu8y5ENxk",
+      "docker": [
+        "sabbellalaharika/documentqa-rag-backend",
+        "sabbellalaharika/documentqa-rag-frontend",
+        "pgvector/pgvector:pg16"
+      ],
+      "featured": true
+    },
+    {
+      "id": "ai-trade-negotiation-simulator",
+      "title": "AI Trade Negotiation Simulator",
+      "description": "An autonomous multi-agent AI system that simulates bilateral trade negotiations between USA and China across multiple rounds. Built with FastAPI and Ollama, it coordinates AI negotiators powered by Llama 3.1 8B, maintains conversation history, evaluates compromise using a dual-factor scoring heuristic, and streams live negotiation updates through Server-Sent Events. Includes local LLM inference, GPU memory optimizations, deterministic fallback handling, JSON Lines outcome logging, an interactive dashboard, and Docker Compose orchestration.",
+      "category": "AI & LLM",
+      "domains": [],
+      "roles": [],
+      "difficulty": "Intermediate",
+      "objective": "Build a multi-agent system where two AI agents representing the USA and China negotiate a simple trade agreement over several rounds. You will learn to orchestrate multi-turn agent conversations, design structured prompts for negotiation, manage application state throughout the process, and implement a scoring system to evaluate outcomes using Ollama and FastAPI.",
+      "industry": [],
+      "techStack": [
+        "Python 3.12",
+        "FastAPI",
+        "Pydantic",
+        "Uvicorn",
+        "HTTPX",
+        "Ollama",
+        "Llama 3.1 8B",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Server-Sent Events",
+        "Docker",
+        "Docker Compose",
+        "pytest"
+      ],
+      "github": "https://github.com/SabbellaLaharika/AI-Trade-Negotiation-Simulator",
+      "youtube": "https://youtu.be/Azd48ieN-IM",
+      "docker": [
+        "sabbellalaharika/ai-trade-negotiation-simulator-api",
+        "ollama/ollama"
+      ],
+      "featured": false
+    },
+    {
+      "id": "collaborative-ai-agent-orchestration-framework",
+      "title": "Collaborative AI Agent Orchestration Framework with LangGraph",
+      "description": "A distributed AI agent framework that coordinates specialized research and writing agents through asynchronous workflows. Built with LangGraph, FastAPI, Celery, Redis, and PostgreSQL, it supports human-in-the-loop approval checkpoints, workflow resumption, real-time WebSocket updates, persistent task records, and structured audit logging. Includes NVIDIA Nemotron integration, retry handling, Docker Compose orchestration, and automated testing.",
+      "category": "AI & LLM",
+      "domains": [],
+      "roles": [],
+      "difficulty": "Hard",
+      "objective": "Build an asynchronous multi-agent system where specialized AI agents collaborate to solve complex, multi-step problems. You will learn to orchestrate agents using LangGraph, manage state with Redis and PostgreSQL, handle background processing with Celery, and implement real-time WebSocket communication in FastAPI. This is crucial for building production-grade, fault-tolerant AI applications that handle long-running workflows with human-in-the-loop capabilities.",
+      "industry": [],
+      "techStack": [
+        "Python",
+        "LangGraph",
+        "LangChain",
+        "FastAPI",
+        "Uvicorn",
+        "Celery",
+        "Redis",
+        "PostgreSQL",
+        "SQLAlchemy",
+        "Pydantic",
+        "Pydantic Settings",
+        "Tenacity",
+        "WebSockets",
+        "HTTPX",
+        "NVIDIA Nemotron",
+        "Docker",
+        "Docker Compose",
+        "pytest",
+        "HTML",
+        "JavaScript"
+      ],
+      "github": "https://github.com/SabbellaLaharika/Collaborative-AI-Agent-Framework",
+      "youtube": "https://youtu.be/izWjtYcSCdQ",
+      "docker": [
+        "sabbellalaharika/collaborative-ai-agent-framework-api",
+        "sabbellalaharika/collaborative-ai-agent-framework-worker",
+        "postgres:15",
+        "redis:7-alpine"
+      ],
+      "featured": true
+    },
+    {
+      "id": "ragscope",
+      "title": "RAGScope",
+      "description": "RAGScope is an automated evaluation regression harness for Retrieval-Augmented Generation pipelines. It compares baseline and candidate pipelines across retrieval recall, answer correctness, groundedness, and P95 latency to detect hidden quality and performance regressions. It includes LLM-based judging, deterministic offline fallbacks, frozen evaluation configurations, Qdrant vector search, structured regression reports, and automated Pytest contract validation.",
+      "category": "AI & LLM",
+      "domains": [],
+      "roles": [],
+      "difficulty": "Intermediate",
+      "objective": "Build an automated evaluation harness to compare two Retrieval-Augmented Generation (RAG) pipelines. Learn to measure retrieval recall, answer correctness, groundedness, and latency independently, catching subtle regressions that aggregate scores hide. This skill is critical for safely deploying continuous improvements to production AI systems.",
+      "industry": [],
+      "techStack": [
+        "Python",
+        "NumPy",
+        "Pandas",
+        "Pytest",
+        "Pydantic",
+        "OpenAI-compatible APIs",
+        "NVIDIA NIM",
+        "Groq",
+        "Qdrant",
+        "Docker",
+        "Docker Compose",
+        "python-dotenv",
+        "Requests"
+      ],
+      "github": "https://github.com/SabbellaLaharika/RAGScope",
+      "youtube": "https://youtu.be/VJhgc2PGriY",
+      "docker": [
+        "sabbellalaharika/ragscope-eval-harness",
+        "qdrant/qdrant:v1.7.4"
+      ],
+      "featured": true
+    },
+    {
+      "id": "contextdeskai",
+      "title": "ContextDeskAI",
+      "description": "A context-aware IT helpdesk agent that manages long-running conversations through token-aware rolling history, pinned memory for critical facts, and dynamic topic tracking. Built with FastAPI, it uses deterministic FIFO eviction, atomic context staging and rollback, LLM provider routing, and JSON session persistence to prevent critical information such as ticket IDs from being lost during topic changes.",
+      "category": "AI & LLM",
+      "domains": [
+        "Backend Development",
+        "Machine Learning"
+      ],
+      "roles": [
+        "AI Engineer"
+      ],
+      "difficulty": "Hard",
+      "objective": "Build an IT helpdesk conversational agent that implements explicit context engineering through token-aware rolling windows, pinned memory for critical facts, and dynamic topic tracking. Preserve important information such as ticket IDs across topic changes without relying on opaque framework abstractions.",
+      "industry": [
+        "Technology"
+      ],
+      "techStack": [
+        "Python 3.12",
+        "FastAPI",
+        "Pydantic",
+        "Uvicorn",
+        "tiktoken",
+        "OpenAI SDK",
+        "Groq",
+        "HTML",
+        "Docker",
+        "Docker Compose",
+        "pytest"
+      ],
+      "github": "https://github.com/SabbellaLaharika/ContextDeskAI",
+      "youtube": "https://youtu.be/xyVI5-uJwlo",
+      "docker": [
+        "sabbellalaharika/contextdeskai"
+      ],
+      "featured": false
+    },
+    {
+      "id": "stateful-multi-agent-ai-orchestration",
+      "title": "Stateful Multi-Agent AI Orchestration System",
+      "description": "A stateful multi-agent AI orchestration platform that handles complex, multi-step tasks through three specialized agents: Planner, Researcher, and Synthesizer. Built with LangGraph and FastAPI, it supports asynchronous execution using Celery and Redis, persistent task and agent event records in PostgreSQL, real-time WebSocket streaming, custom validated tools, and an interactive React dashboard.",
+      "category": "AI & LLM",
+      "domains": [
+        "Backend Development",
+        "Machine Learning"
+      ],
+      "roles": [
+        "AI Engineer"
+      ],
+      "difficulty": "Intermediate",
+      "objective": "Design and build a stateful multi-agent AI system capable of solving complex, multi-step problems by orchestrating specialized AI agents, implementing reliable custom tools, and maintaining an auditable execution trail.",
+      "industry": [
+        "Software Development"
+      ],
+      "techStack": [
+        "Python",
+        "LangGraph",
+        "LangChain",
+        "FastAPI",
+        "Pydantic",
+        "Celery",
+        "Redis",
+        "PostgreSQL",
+        "SQLAlchemy",
+        "React",
+        "TypeScript",
+        "Vite",
+        "WebSockets",
+        "Docker",
+        "Docker Compose"
+      ],
+      "github": "https://github.com/SabbellaLaharika/Multi-Agent-Orchestration-System",
+      "youtube": "https://youtu.be/4MThMby7vzM",
+      "docker": [
+        "sabbellalaharika/multi-agent-api",
+        "sabbellalaharika/multi-agent-worker",
+        "sabbellalaharika/multi-agent-ui",
+        "postgres:15-alpine",
+        "redis:7-alpine"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vision-fusion-ai",
+      "title": "VisionFusionAI",
+      "description": "A full-stack multimodal AI platform combining Vision-Language Models for intelligent image analysis and diffusion models for generative image synthesis. Features asynchronous HTTP 202 task processing, PostgreSQL task tracking, S3-compatible object storage, and a responsive Next.js interface.",
+      "category": "Computer Vision",
+      "domains": [
+        "Backend Development",
+        "Frontend Development",
+        "Machine Learning"
+      ],
+      "roles": [
+        "AI Engineer"
+      ],
+      "difficulty": "Intermediate",
+      "objective": "Build a full-stack multimodal AI application that enables users to upload images for intelligent analysis and generate new images from text prompts using Vision-Language Models and Diffusion Models.",
+      "industry": [
+        "Artificial Intelligence"
+      ],
+      "techStack": [
+        "Python 3.12",
+        "FastAPI",
+        "Next.js 14",
+        "React",
+        "Tailwind CSS",
+        "Pydantic",
+        "SQLModel",
+        "PostgreSQL 15",
+        "SQLite",
+        "HTTPX",
+        "Pillow",
+        "boto3",
+        "NVIDIA AI",
+        "Google Gemini",
+        "OpenAI GPT-4o",
+        "Stability AI SDXL 1.0",
+        "OpenAI DALL-E 3",
+        "AWS S3",
+        "Cloudflare R2",
+        "MinIO",
+        "Docker",
+        "Docker Compose",
+        "Pytest"
+      ],
+      "github": "https://github.com/SabbellaLaharika/VisionGenPipeline",
+      "youtube": "https://youtu.be/SJNPTlpEFE4",
+      "docker": [
+        "sabbellalaharika/visionfusion-backend",
+        "sabbellalaharika/visionfusion-frontend",
+        "postgres:15"
+      ],
+      "featured": false
+    },
+    {
+      "id": "agentboundarylab",
+      "title": "AgentBoundaryLab",
+      "description": "AgentBoundaryLab is a secure control plane for executing and evaluating untrusted AI agent workloads inside isolated Celesto microVM sandboxes. It combines pre-execution safety hooks, command auditing, PostgreSQL run-state tracking, sandbox lifecycle management, snapshot-based failure recovery, containment testing, and reliability evaluation.",
+      "category": "Cybersecurity",
+      "domains": [
+        "Backend Development",
+        "Cybersecurity",
+        "Machine Learning"
+      ],
+      "roles": [
+        "AI Engineer"
+      ],
+      "difficulty": "Hard",
+      "objective": "Build an agent whose tools run inside Celesto sandboxes, with a run ledger that records executions. Demonstrate microVM isolation, sandbox capabilities, cleanup on success and failure, recovery when Step 7 of a 10-step task fails, and evaluation across fresh runs.",
+      "industry": [],
+      "techStack": [
+        "Python 3.11",
+        "FastAPI",
+        "Uvicorn",
+        "Pydantic",
+        "PostgreSQL 15",
+        "SQLAlchemy",
+        "psycopg2",
+        "Docker",
+        "Docker Compose",
+        "Pytest",
+        "Celesto microVM",
+        "Firecracker",
+        "JSON",
+        "JSONL"
+      ],
+      "github": "https://github.com/SabbellaLaharika/AgentBoundaryLab",
+      "youtube": "https://youtu.be/jAiozbb_ayI",
+      "docker": [
+        "sabbellalaharika/agentboundarylab",
+        "postgres:15-alpine"
+      ],
+      "featured": false
+    },
+    {
+      "id": "medecho",
+      "title": "MedEcho – Talk. Diagnose. Heal.",
+      "description": "An AI-powered healthcare support platform that combines multilingual, conversational symptom analysis with patient and doctor workflows. A React frontend connects to a Node.js/Express backend for authentication, medical reports, health records, and appointment scheduling, while a Python/Flask machine-learning service extracts symptoms, handles negation, and predicts possible conditions. The platform also supports doctor schedule management, emergency slot blocking, health dashboards, reminders, and remote consultations through Jitsi.",
+      "category": "AI & Healthcare",
+      "domains": [
+        "Healthcare Technology",
+        "Backend Development",
+        "Machine Learning",
+        "Full-Stack Development"
+      ],
+      "roles": [
+        "Full Stack Developer",
+        "Backend Developer",
+        "AI Engineer",
+        "Machine Learning Engineer"
+      ],
+      "difficulty": "Hard",
+      "objective": "To build an integrated healthcare support platform with a conversational interface for symptom elicitation through text and speech, a Python-based machine-learning service for disease prediction, secure patient and doctor accounts, digital medical reports, conflict-aware appointment scheduling, and remote consultations. The system aims to connect preliminary symptom assessment with professional medical consultation in a multilingual application.",
+      "industry": [
+        "Healthcare"
+      ],
+      "techStack": [
+        "React",
+        "Vite",
+        "TypeScript",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "Python",
+        "Flask",
+        "scikit-learn",
+        "PostgreSQL",
+        "Prisma ORM",
+        "JWT",
+        "bcrypt",
+        "langdetect",
+        "Google Translator",
+        "Jitsi",
+        "Node-cron"
+      ],
+      "github": "https://github.com/SabbellaLaharika/MedEcho-Talk-Diagnose-Heal",
+      "youtube": null,
+      "docker": [],
+      "featured": true,
+      "liveDemo": "https://med-echo-talk-diagnose-heal.vercel.app/"
+    },
+    {
+      "id": "trustrevert",
+      "title": "TrustRevert — Progressive Autonomy Agent Harness",
+      "description": "A progressive-autonomy agent harness built around trust-based tool execution. It supports human-in-the-loop approvals, safety guardrails, auditable action logs, and deterministic state rollback so agent actions can be reviewed and reversed. The repository describes a FastAPI, Pydantic, and PostgreSQL implementation.",
+      "category": "AI & LLM",
+      "domains": [
+        "Machine Learning",
+        "Backend Development"
+      ],
+      "roles": [
+        "AI Engineer",
+        "Backend Developer"
+      ],
+      "difficulty": null,
+      "objective": null,
+      "industry": [],
+      "techStack": [
+        "Python",
+        "FastAPI",
+        "Pydantic",
+        "PostgreSQL"
+      ],
+      "github": "https://github.com/SabbellaLaharika/TrustRevert",
+      "youtube": null,
+      "docker": [],
+      "featured": false
+    },
+    {
+      "id": "literaquestai",
+      "title": "LiteraQuestAI — Multi-Agent Academic Research Assistant",
+      "description": "A multi-agent academic research assistant that discovers scholarly papers through academic APIs, summarizes research findings, and generates structured literature reviews with Markdown reports and BibTeX references. The repository identifies LangGraph, Redis, and Ollama as core technologies.",
+      "category": "AI & LLM",
+      "domains": [
+        "Machine Learning",
+        "Research"
+      ],
+      "roles": [
+        "AI Engineer",
+        "Machine Learning Engineer"
+      ],
+      "difficulty": null,
+      "objective": null,
+      "industry": [
+        "Education",
+        "Research"
+      ],
+      "techStack": [
+        "Python",
+        "LangGraph",
+        "Redis",
+        "Ollama"
+      ],
+      "github": "https://github.com/SabbellaLaharika/LiteraQuestAI",
+      "youtube": null,
+      "docker": [],
+      "featured": false
+    },
+    {
+      "id": "querysalesai",
+      "title": "QuerySalesAI — AI Sales Query Agent with MCP",
+      "description": "An AI-powered sales query agent that converts natural-language questions into secure, read-only SQL queries. It uses the Model Context Protocol (MCP), FastAPI, and SQLite to return structured results suitable for analysis and charting.",
+      "category": "AI & LLM",
+      "domains": [
+        "Machine Learning",
+        "Backend Development",
+        "Data Engineering"
+      ],
+      "roles": [
+        "AI Engineer",
+        "Backend Developer"
+      ],
+      "difficulty": null,
+      "objective": null,
+      "industry": [
+        "Sales",
+        "Business Intelligence"
+      ],
+      "techStack": [
+        "Python",
+        "FastAPI",
+        "Model Context Protocol (MCP)",
+        "SQLite",
+        "SQL"
+      ],
+      "github": "https://github.com/SabbellaLaharika/QuerySalesAI",
+      "youtube": null,
+      "docker": [],
+      "featured": false
+    },
+    {
+      "id": "coursemcp",
+      "title": "CourseMCP — Model Context Protocol Server for a University Course Catalog",
+      "description": "An MCP server that exposes university course-catalog capabilities to AI assistants, including course search, prerequisite exploration, instructor lookup, and course-dependency navigation.",
+      "category": "AI & LLM",
+      "domains": [
+        "Backend Development",
+        "Education"
+      ],
+      "roles": [
+        "AI Engineer",
+        "Backend Developer"
+      ],
+      "difficulty": null,
+      "objective": null,
+      "industry": [
+        "Education"
+      ],
+      "techStack": [
+        "Model Context Protocol (MCP)"
+      ],
+      "github": "https://github.com/SabbellaLaharika/CourseMCP",
+      "youtube": null,
+      "docker": [],
+      "featured": false
+    },
+    {
+      "id": "multidoc-rag-qa",
+      "title": "MultiDoc-RAG-QA — Multi-Document Retrieval-Augmented Q&A",
+      "description": "A multi-document Retrieval-Augmented Generation system for contextual question answering. It combines semantic retrieval with conversational memory and source-aware citations, aiming to keep responses grounded in retrieved document content and reduce unsupported answers.",
+      "category": "AI & LLM",
+      "domains": [
+        "Machine Learning",
+        "Backend Development"
+      ],
+      "roles": [
+        "AI Engineer",
+        "Machine Learning Engineer"
+      ],
+      "difficulty": null,
+      "objective": null,
+      "industry": [
+        "Research",
+        "Knowledge Management"
+      ],
+      "techStack": [
+        "Python",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      "github": "https://github.com/SabbellaLaharika/MultiDoc-RAG-QA",
+      "youtube": null,
+      "docker": [],
+      "featured": false
+    },
+    {
+      "id": "toolrecover",
+      "title": "ToolRecover — Fault-Tolerant AI Function-Calling Router",
+      "description": "A fault-tolerant AI function-calling router that validates tool arguments against schemas, attempts targeted recovery from invalid or failed calls, and supports failure testing to examine tool-execution reliability.",
+      "category": "AI & LLM",
+      "domains": [
+        "Machine Learning",
+        "Backend Development"
+      ],
+      "roles": [
+        "AI Engineer",
+        "Backend Developer"
+      ],
+      "difficulty": null,
+      "objective": null,
+      "industry": [
+        "Technology"
+      ],
+      "techStack": [
+        "Python",
+        "Pydantic"
+      ],
+      "github": "https://github.com/SabbellaLaharika/ToolRecover",
+      "youtube": null,
+      "docker": [],
+      "featured": false
+    },
+    {
+      "id": "tweetguardai",
+      "title": "TweetGuardAI — Guardrailed X Posting Agent Harness",
+      "description": "A guardrailed agent harness for preparing and publishing posts to X. The repository describes deterministic content validation, safety checks, persistent browser sessions, duplicate-post prevention, and auditable execution traces using Playwright and Pydantic.",
+      "category": "AI & LLM",
+      "domains": [
+        "Machine Learning",
+        "Automation"
+      ],
+      "roles": [
+        "AI Engineer",
+        "Automation Engineer"
+      ],
+      "difficulty": null,
+      "objective": null,
+      "industry": [
+        "Social Media",
+        "Technology"
+      ],
+      "techStack": [
+        "Python",
+        "Playwright",
+        "Pydantic"
+      ],
+      "github": "https://github.com/SabbellaLaharika/TweetGuardAI",
+      "youtube": null,
+      "docker": [],
+      "featured": false
+    },
+    {
+      "id": "draftweave",
+      "title": "DraftWeave — Telegram Content Agent with Persistent Memory",
+      "description": "An AI-powered Telegram agent that transforms text, URLs, and PDF inputs into personalized content for X and LinkedIn. It uses persistent style memory to maintain consistency across generated content.",
+      "category": "AI & LLM",
+      "domains": [
+        "Machine Learning",
+        "Automation"
+      ],
+      "roles": [
+        "AI Engineer",
+        "Automation Engineer"
+      ],
+      "difficulty": null,
+      "objective": null,
+      "industry": [
+        "Social Media",
+        "Content Creation"
+      ],
+      "techStack": [
+        "Python",
+        "Telegram Bot API",
+        "Ollama",
+        "Google Sheets"
+      ],
+      "github": "https://github.com/SabbellaLaharika/DraftWeave",
+      "youtube": null,
+      "docker": [],
+      "featured": false
+    },
+    {
+      "id": "clawlearn-ai",
+      "title": "ClawLearn-AI — Personalized AI Learning Assistant",
+      "description": "An AI-powered personalized learning assistant with adaptive onboarding, persistent memory, automated daily technology briefs, and web-powered interview preparation. The repository presents it as a Telegram-based learning assistant built with OpenClaw.",
+      "category": "AI & LLM",
+      "domains": [
+        "Machine Learning",
+        "Education",
+        "Automation"
+      ],
+      "roles": [
+        "AI Engineer",
+        "Automation Engineer"
+      ],
+      "difficulty": null,
+      "objective": null,
+      "industry": [
+        "Education",
+        "Technology"
+      ],
+      "techStack": [
+        "Python",
+        "OpenClaw",
+        "Telegram"
+      ],
+      "github": "https://github.com/SabbellaLaharika/ClawLearn-AI",
+      "youtube": null,
+      "docker": [],
+      "featured": false
+    },
+    {
+      "id": "production-ready-payment-gateway-async-webhooks",
+      "title": "Production-Ready Payment Gateway with Async Processing and Webhooks",
+      "description": "A full-stack payment gateway with asynchronous payment processing, secure webhook delivery using HMAC signatures, idempotency key handling, refund processing, a merchant dashboard, hosted checkout, and an embeddable JavaScript SDK. The repository includes Docker Compose-based deployment.",
+      "category": "Backend",
+      "domains": [
+        "Backend Development",
+        "Full Stack Development",
+        "DevOps"
+      ],
+      "roles": [
+        "Backend Developer",
+        "Full Stack Developer"
+      ],
+      "difficulty": null,
+      "objective": null,
+      "industry": [
+        "Finance",
+        "FinTech"
+      ],
+      "techStack": [
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "Redis",
+        "BullMQ",
+        "React",
+        "JavaScript",
+        "Docker",
+        "Docker Compose",
+        "HMAC-SHA256"
+      ],
+      "github": "https://github.com/SabbellaLaharika/GPP-Task-5-Build-Production-Ready-Payment-Gateway-with-Async-Processing-and-Webhooks",
+      "youtube": null,
+      "docker": [],
+      "featured": true
+    }
+  ]
+}

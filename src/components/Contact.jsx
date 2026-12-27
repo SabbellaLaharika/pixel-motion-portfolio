@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Mail, Send, CheckCircle, AlertCircle, Phone } from "lucide-react";
-import { FaGithub, FaLinkedin, FaWhatsapp } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaWhatsapp, FaYoutube } from "react-icons/fa";
 import { useRef, useState } from "react";
 import emailjs from "@emailjs/browser";
 
@@ -47,9 +47,9 @@ export default function Contact() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              <h2 className="text-4xl font-bold mb-6">Let's Connect</h2>
+              <h2 className="text-4xl font-bold mb-6">Let&apos;s Connect</h2>
               <p className="text-gray-600 dark:text-gray-300 mb-8 text-lg leading-relaxed">
-                I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions.
+                I&apos;m always open to discussing new projects, creative ideas or opportunities to be part of your visions.
               </p>
 
               <div className="space-y-4 md:space-y-6">
@@ -100,31 +100,43 @@ export default function Contact() {
                   </a>
                 </div>
 
-                {/* GitHub & LinkedIn Row */}
-                <div className="flex flex-row gap-3 md:gap-4">
+                {/* GitHub, LinkedIn & YouTube Row */}
+                <div className="grid grid-cols-3 gap-3">
                   <a
                     href={process.env.NEXT_PUBLIC_PERSONAL_GITHUB}
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Visit my GitHub profile"
-                    className="flex-1 flex items-center group p-3 md:p-4 bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10 rounded-2xl transition-all border border-transparent hover:border-black/5 dark:hover:border-white/10"
+                    className="flex flex-col items-center justify-center gap-2 group p-3.5 bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10 rounded-2xl transition-all border border-transparent hover:border-black/5 dark:hover:border-white/10"
                   >
-                    <div className="w-9 h-9 md:w-11 md:h-11 rounded-xl bg-gray-800 flex items-center justify-center mr-3 md:mr-4 group-hover:bg-gray-700 transition-colors shrink-0">
+                    <div className="w-10 h-10 rounded-xl bg-gray-800 flex items-center justify-center group-hover:bg-gray-700 transition-colors shrink-0">
                       <FaGithub size={18} className="text-gray-300 group-hover:text-white transition-colors" />
                     </div>
-                    <span className="text-[clamp(0.8rem,2vw,0.95rem)] font-bold text-gray-700 dark:text-gray-200">GitHub</span>
+                    <span className="text-xs sm:text-sm font-bold text-gray-700 dark:text-gray-200">GitHub</span>
                   </a>
                   <a
                     href={process.env.NEXT_PUBLIC_PERSONAL_LINKEDIN}
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Visit my LinkedIn profile"
-                    className="flex-1 flex items-center group p-3 md:p-4 bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10 rounded-2xl transition-all border border-transparent hover:border-black/5 dark:hover:border-white/10"
+                    className="flex flex-col items-center justify-center gap-2 group p-3.5 bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10 rounded-2xl transition-all border border-transparent hover:border-black/5 dark:hover:border-white/10"
                   >
-                    <div className="w-9 h-9 md:w-11 md:h-11 rounded-xl bg-blue-900/30 flex items-center justify-center mr-3 md:mr-4 group-hover:bg-blue-600 transition-colors shrink-0">
+                    <div className="w-10 h-10 rounded-xl bg-blue-900/30 flex items-center justify-center group-hover:bg-blue-600 transition-colors shrink-0">
                       <FaLinkedin size={18} className="text-blue-400 group-hover:text-white transition-colors" />
                     </div>
-                    <span className="text-[clamp(0.8rem,2vw,0.95rem)] font-bold text-gray-700 dark:text-gray-200">LinkedIn</span>
+                    <span className="text-xs sm:text-sm font-bold text-gray-700 dark:text-gray-200">LinkedIn</span>
+                  </a>
+                  <a
+                    href="https://www.youtube.com/@LaharikaSabbella"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Visit my YouTube channel"
+                    className="flex flex-col items-center justify-center gap-2 group p-3.5 bg-black/5 dark:bg-white/5 hover:bg-red-500/10 dark:hover:bg-red-500/10 rounded-2xl transition-all border border-transparent hover:border-red-500/20"
+                  >
+                    <div className="w-10 h-10 rounded-xl bg-red-500/20 flex items-center justify-center group-hover:bg-red-600 transition-colors shrink-0">
+                      <FaYoutube size={18} className="text-red-500 group-hover:text-white transition-colors" />
+                    </div>
+                    <span className="text-xs sm:text-sm font-bold text-gray-700 dark:text-gray-200">YouTube</span>
                   </a>
                 </div>
               </div>
