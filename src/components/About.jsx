@@ -50,9 +50,10 @@ export default function About() {
               className="flex-1 text-center lg:text-left"
             >
               <p className="text-lg text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
-                I&apos;m a Software Engineer based in India focused on building
-                resilient backend architectures, AI-powered workflows, and
-                full-stack web platforms. Across 46+ engineering repositories, I&apos;ve
+                I&apos;m Sabbella Laharika, a Software Engineer
+                based in India focused on building resilient backend
+                architectures, AI-powered workflows, and full-stack web
+                platforms. Across 46+ engineering repositories, I&apos;ve
                 shipped everything from CQRS financial ledgers and RabbitMQ
                 pipelines to multi-agent LangGraph and RAG systems.
               </p>
@@ -64,9 +65,9 @@ export default function About() {
                 distributed consensus, and production ML evaluation.
               </p>
               <div className="flex justify-center lg:justify-start">
-                <a 
-                  href="/Sabbella%20Laharika%20Resume%20QR.pdf" 
-                  target="_blank" 
+                <a
+                  href="/Sabbella%20Laharika%20Resume%20QR.pdf"
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="px-8 py-4 bg-primary hover:opacity-90 text-white rounded-xl font-semibold flex items-center justify-center gap-2 transition-opacity shadow-lg shadow-primary/25"
                 >
@@ -77,7 +78,7 @@ export default function About() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -88,8 +89,8 @@ export default function About() {
               <p className="text-[10px] uppercase tracking-[0.2em] font-black text-gray-600 dark:text-gray-400 mb-1">End-to-End Demos</p>
               <p className="text-gray-900 dark:text-gray-300 font-bold">Video Walkthroughs</p>
             </motion.div>
-            
-            <motion.div 
+
+            <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -101,7 +102,7 @@ export default function About() {
               <p className="text-gray-900 dark:text-gray-300 font-bold">Systems Built</p>
             </motion.div>
 
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}

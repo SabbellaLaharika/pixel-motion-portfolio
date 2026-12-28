@@ -15,14 +15,21 @@ const outfit = Outfit({
 });
 
 export const metadata = {
+  metadataBase: new URL("https://sabbella-laharika-portfolio.vercel.app"),
   title: "Sabbella Laharika | AI, Backend & Full-Stack Engineer",
   description:
-    "Personal portfolio of Sabbella Laharika, a Software Engineer specializing in AI/LLM Agents, Distributed Backend Systems, RAG Pipelines, and Full-Stack Architecture.",
+    "Portfolio of Sabbella Laharika, an AI, Backend & Full-Stack Engineer specializing in Multi-Agent Systems, RAG Pipelines, and Distributed Architectures.",
   keywords: [
     "Sabbella Laharika",
+    "Laharika Sabbella",
+    "Laharika",
     "Software Engineer",
     "AI Engineer",
     "Backend Engineer",
+    "Full Stack Engineer",
+    "Software Developer",
+    "Full Stack Developer",
+    "Backend Developer",
     "Distributed Systems",
     "LangGraph",
     "RAG",
@@ -34,6 +41,32 @@ export const metadata = {
     "Next.js",
   ],
   authors: [{ name: "Sabbella Laharika" }],
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title: "Sabbella Laharika | AI, Backend & Full-Stack Engineer",
+    description:
+      "Explore 46+ systems, architecture case studies, and 35+ video walkthroughs by Sabbella Laharika.",
+    url: "https://sabbella-laharika-portfolio.vercel.app",
+    siteName: "Sabbella Laharika Portfolio",
+    images: [
+      {
+        url: "/Photo1.webp",
+        width: 960,
+        height: 1280,
+        alt: "Sabbella Laharika",
+      },
+    ],
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sabbella Laharika | AI, Backend & Full-Stack Engineer",
+    description:
+      "AI, Backend & Full-Stack Engineer specializing in Multi-Agent Systems, RAG Pipelines, and Distributed Architectures.",
+    images: ["/Photo1.webp"],
+  },
   icons: {
     icon: "/favicon-brand.png",
     apple: "/favicon-brand.png",
@@ -46,11 +79,32 @@ export const viewport = {
 };
 
 export default function RootLayout({ children }) {
+  const sameAs = [
+    process.env.NEXT_PUBLIC_PERSONAL_GITHUB,
+    process.env.NEXT_PUBLIC_PERSONAL_LINKEDIN,
+    "https://www.youtube.com/@LaharikaSabbella",
+  ].filter(Boolean);
+
+  const personJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: "Sabbella Laharika",
+    alternateName: "Laharika Sabbella",
+    url: "https://sabbella-laharika-portfolio.vercel.app",
+    image: "https://sabbella-laharika-portfolio.vercel.app/Photo1.webp",
+    jobTitle: "AI, Backend & Full-Stack Engineer",
+    sameAs,
+  };
+
   return (
     <html lang="en" className="scroll-smooth" suppressHydrationWarning>
       <body
         className={`${inter.variable} ${outfit.variable} antialiased`}
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
         <ThemeProvider attribute="data-theme" defaultTheme="dark" enableSystem={false}>
           <ScrollProgress />
           {children}

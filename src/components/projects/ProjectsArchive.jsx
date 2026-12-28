@@ -286,10 +286,6 @@ export default function ProjectsArchive() {
               const extraStack = stack.length - 5;
               const category = normalizeCategory(project.category);
               const youtubeId = getYouTubeId(project.youtube);
-              const localImg = LOCAL_IMAGES[project.id];
-              const thumbSrc = youtubeId
-                ? `https://i.ytimg.com/vi/${youtubeId}/mqdefault.jpg`
-                : localImg;
 
               return (
                 <motion.article
@@ -348,47 +344,46 @@ export default function ProjectsArchive() {
                             </span>
                           </a>
                         </div>
-                      ) : localImg && !youtubeId ? (
-                        <a
-                          href={project.github}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          aria-label={`View ${project.title} architecture`}
-                          className="relative block aspect-video w-full overflow-hidden bg-gray-100 dark:bg-gray-900 border-b border-black/5 dark:border-white/5"
-                        >
-                          <Image
-                            src={localImg}
-                            alt={`${project.title} architecture`}
-                            fill
-                            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                            loading="lazy"
-                            className="object-cover transition-transform duration-500 group-hover:scale-105 dark:brightness-[0.94]"
-                          />
-                          <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
-                          <span className="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/75 backdrop-blur-md text-[10px] font-bold uppercase tracking-wider text-white border border-white/15">
-                            Architecture ↗
-                          </span>
-                        </a>
                       ) : (
                         <a
                           href={project.github}
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={`View ${project.title} on GitHub`}
-                          className="relative block aspect-video w-full overflow-hidden bg-gray-100 dark:bg-gray-900 border-b border-black/5 dark:border-white/5"
+                          className="relative flex aspect-video w-full flex-col justify-between overflow-hidden bg-gradient-to-br from-[#0f172a] via-[#111827] to-[#1e1b4b] border-b border-white/10 p-4 text-left"
                         >
-                          <Image
-                            src={`https://opengraph.githubassets.com/1/${project.github.replace("https://github.com/", "")}`}
-                            alt={`${project.title} GitHub repository preview`}
-                            fill
-                            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                            loading="lazy"
-                            className="object-cover transition-transform duration-500 group-hover:scale-105"
-                          />
-                          <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
-                          <span className="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-black/75 backdrop-blur-md text-[10px] font-bold uppercase tracking-wider text-white border border-white/15">
-                            GitHub Repo ↗
-                          </span>
+                          <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_top_right,var(--primary),transparent_60%)]" />
+                          <div className="relative z-10 flex items-center justify-between">
+                            <div className="flex items-center gap-1.5">
+                              <span className="w-2.5 h-2.5 rounded-full bg-rose-500/80" />
+                              <span className="w-2.5 h-2.5 rounded-full bg-amber-400/80" />
+                              <span className="w-2.5 h-2.5 rounded-full bg-emerald-400/80" />
+                            </div>
+                            <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-gray-300">
+                              <FaGithub size={12} /> Source
+                            </span>
+                          </div>
+
+                          <div className="relative z-10 my-auto space-y-1.5">
+                            <p className="font-mono text-[10px] text-primary/90">
+                              $ gh repo view
+                            </p>
+                            <p className="font-mono text-sm font-bold text-white/95 truncate">
+                              {project.github
+                                ?.replace("https://github.com/", "")
+                                || project.id}
+                            </p>
+                          </div>
+
+                          <div className="relative z-10 flex items-center justify-between text-[10px] text-gray-400">
+                            <span className="font-semibold truncate max-w-[65%]">
+                              {(project.domains || []).slice(0, 2).join(" • ") ||
+                                category}
+                            </span>
+                            <span className="px-2 py-0.5 rounded-md bg-white/10 text-white font-bold uppercase tracking-wider">
+                              Repo ↗
+                            </span>
+                          </div>
                         </a>
                       ))}
 

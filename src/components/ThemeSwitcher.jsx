@@ -25,7 +25,7 @@ export default function ThemeSwitcher() {
   );
   const [isOpen, setIsOpen] = useState(false);
   const [activeColor, setActiveColor] = useState(() => {
-    if (typeof window !== "undefined") {
+    if (typeof document !== "undefined") {
       return localStorage.getItem("theme-color") || "blue";
     }
     return "blue";

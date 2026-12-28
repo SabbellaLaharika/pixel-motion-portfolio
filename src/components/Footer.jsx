@@ -63,9 +63,9 @@ export default function Footer() {
             loading="lazy"
             className="rounded-full shadow-sm"
           />
-          <p className="text-gray-500 dark:text-gray-400 text-[11px]">
-            © {new Date().getFullYear()} Sabbella Laharika. Built for AI,
-            backend &amp; full-stack scale.
+          <p className="text-gray-600 dark:text-gray-400 text-[11px]">
+            &copy; {new Date().getFullYear()}{" "}
+            Sabbella Laharika. Engineered for scale.
           </p>
         </div>
         

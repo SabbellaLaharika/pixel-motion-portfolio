@@ -43,8 +43,11 @@ export default function Hero() {
             >
               Available for Opportunities
             </motion.div>
+            <p className="text-base md:text-lg font-semibold text-gray-500 dark:text-gray-400 mb-1">
+              Hi, I&apos;m
+            </p>
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 leading-tight">
-              I&apos;m <span className="text-gradient">Sabbella Laharika</span>
+              <span className="text-gradient">Sabbella Laharika</span>
             </h1>
             <p className="text-lg md:text-xl text-gray-600 dark:text-gray-400 mb-8 max-w-lg mx-auto lg:mx-0 leading-relaxed">
               AI, Backend &amp; Full-Stack Engineer building production-grade
