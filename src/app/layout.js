@@ -16,7 +16,7 @@ const outfit = Outfit({
 
 export const metadata = {
   metadataBase: new URL("https://sabbella-laharika-portfolio.vercel.app"),
-  title: "Sabbella Laharika | AI, Backend & Full-Stack Engineer",
+  title: "Sabbella Laharika | Portfolio — AI, Backend & Full-Stack Engineer",
   description:
     "Portfolio of Sabbella Laharika, an AI, Backend & Full-Stack Engineer specializing in Multi-Agent Systems, RAG Pipelines, and Distributed Architectures.",
   keywords: [
@@ -45,7 +45,7 @@ export const metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "Sabbella Laharika | AI, Backend & Full-Stack Engineer",
+    title: "Sabbella Laharika | Portfolio — AI, Backend & Full-Stack Engineer",
     description:
       "Explore 46+ systems, architecture case studies, and 35+ video walkthroughs by Sabbella Laharika.",
     url: "https://sabbella-laharika-portfolio.vercel.app",
@@ -62,7 +62,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sabbella Laharika | AI, Backend & Full-Stack Engineer",
+    title: "Sabbella Laharika | Portfolio — AI, Backend & Full-Stack Engineer",
     description:
       "AI, Backend & Full-Stack Engineer specializing in Multi-Agent Systems, RAG Pipelines, and Distributed Architectures.",
     images: ["/Photo1.webp"],
@@ -70,6 +70,9 @@ export const metadata = {
   icons: {
     icon: "/favicon-brand.png",
     apple: "/favicon-brand.png",
+  },
+  verification: {
+    google: "FUWqchQt9cXLkwSp3Df5xRyo-zTYXR1UEPV0yo5DzI4",
   },
 };
 
