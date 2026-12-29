@@ -6,6 +6,9 @@ export const metadata = {
   title: "All Engineering Projects | Sabbella Laharika",
   description:
     "Searchable archive of system architecture, distributed systems, AI/LLM, and full-stack engineering repositories by Sabbella Laharika.",
+  alternates: {
+    canonical: "/projects",
+  },
 };
 
 export default function ProjectsPage() {
