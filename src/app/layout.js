@@ -73,6 +73,9 @@ export const metadata = {
   },
   verification: {
     google: "FUWqchQt9cXLkwSp3Df5xRyo-zTYXR1UEPV0yo5DzI4",
+    other: {
+      "msvalidate.01": "8D3F0D82165EA9A32E40153B5AD4554B",
+    },
   },
 };
 
@@ -99,6 +102,14 @@ export default function RootLayout({ children }) {
     sameAs,
   };
 
+  const websiteJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Sabbella Laharika",
+    alternateName: ["Laharika Sabbella", "Sabbella Laharika Portfolio"],
+    url: "https://sabbella-laharika-portfolio.vercel.app",
+  };
+
   return (
     <html lang="en" className="scroll-smooth" suppressHydrationWarning>
       <body
@@ -106,7 +117,9 @@ export default function RootLayout({ children }) {
       >
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify([personJsonLd, websiteJsonLd]),
+          }}
         />
         <ThemeProvider attribute="data-theme" defaultTheme="dark" enableSystem={false}>
           <ScrollProgress />
