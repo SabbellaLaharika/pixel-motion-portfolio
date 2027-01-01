@@ -22,6 +22,8 @@ export const metadata = {
   keywords: [
     "Sabbella Laharika",
     "Laharika Sabbella",
+    "sabbellalaharika",
+    "laharikasabbella",
     "Laharika",
     "Software Engineer",
     "AI Engineer",
@@ -95,7 +97,11 @@ export default function RootLayout({ children }) {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Sabbella Laharika",
-    alternateName: "Laharika Sabbella",
+    alternateName: [
+      "Laharika Sabbella",
+      "sabbellalaharika",
+      "laharikasabbella",
+    ],
     url: "https://sabbella-laharika-portfolio.vercel.app",
     image: "https://sabbella-laharika-portfolio.vercel.app/Photo1.webp",
     jobTitle: "AI, Backend & Full-Stack Engineer",
@@ -106,7 +112,15 @@ export default function RootLayout({ children }) {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "Sabbella Laharika",
-    alternateName: ["Laharika Sabbella", "Sabbella Laharika Portfolio"],
+    alternateName: [
+      "Laharika Sabbella",
+      "Sabbella Laharika Portfolio",
+      "Laharika Sabbella Portfolio",
+      "Sabbella Laharika Website",
+      "Laharika Sabbella Website",
+      "sabbellalaharika",
+      "laharikasabbella",
+    ],
     url: "https://sabbella-laharika-portfolio.vercel.app",
   };
 
